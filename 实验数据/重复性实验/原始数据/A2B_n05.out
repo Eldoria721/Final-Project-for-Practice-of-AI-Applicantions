@@ -1,0 +1,13 @@
+[run_dwb_gazebo] start=(-3.5,-2.0) goal=(3.5,2.0)
+[run_dwb_gazebo] nav2_params=<rmua19_nav 默认：差速配置>
+[run_dwb_gazebo] 启动仿真 ...
+[run_dwb_gazebo] sim topics ready (waited 1s)
+[run_dwb_gazebo] 启动 Nav2 ...
+[run_dwb_gazebo] 第 1 次启动未就绪（lifecycle_manager 未到 active），清理后重试一次
+[run_dwb_gazebo] 启动仿真 ...
+[run_dwb_gazebo] sim topics ready (waited 1s)
+[run_dwb_gazebo] 启动 Nav2 ...
+[run_dwb_gazebo] nav2 active=1
+[run_dwb_gazebo] status:
+{"result": "succeeded", "steps": 127, "final_dist_to_goal": 0.1409, "final_x": 3.3796, "final_y": 2.0732}
+[run_dwb_gazebo] done. outdir=/home/ubuntu22/stand_up_v2/中期答辩/重复性实验/原始数据/A2B_n05

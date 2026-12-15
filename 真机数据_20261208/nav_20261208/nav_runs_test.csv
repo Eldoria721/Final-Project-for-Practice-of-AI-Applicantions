@@ -1,0 +1,2 @@
+layout,run,time,goal_x,goal_y,result,final_x,final_y,yaw_deg,distance_error_m,time_s,path_m,min_scan_m,success
+first_test,1,2026-12-08 12:27:37,1.500,0.400,SUCCEEDED,1.280,0.311,19.1,0.237,7.6,1.34,0.258,1

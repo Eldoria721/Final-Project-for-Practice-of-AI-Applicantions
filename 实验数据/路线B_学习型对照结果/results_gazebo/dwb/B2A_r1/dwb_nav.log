@@ -1,0 +1,285 @@
+[INFO] [launch]: All log files can be found below /home/ubuntu22/.ros/log/2026-10-12-17-04-50-230721-ubuntu22-36985
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [static_transform_publisher-1]: process started with pid [36989]
+[INFO] [map_server-2]: process started with pid [36991]
+[INFO] [amcl-3]: process started with pid [36993]
+[INFO] [controller_server-4]: process started with pid [36995]
+[INFO] [planner_server-5]: process started with pid [36997]
+[INFO] [behavior_server-6]: process started with pid [36999]
+[INFO] [bt_navigator-7]: process started with pid [37001]
+[INFO] [lifecycle_manager-8]: process started with pid [37003]
+[static_transform_publisher-1] [INFO] [1791795890.277729542] [base_link_to_laser]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.155000', '0.000000', '0.100000')
+[static_transform_publisher-1] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-1] from 'base_link' to 'red_standard_robot1/front_rplidar_a2/front_rplidar_a2'
+[lifecycle_manager-8] [INFO] [1791795890.286504739] [lifecycle_manager_navigation]: Creating
+[lifecycle_manager-8] [INFO] [1791795890.288359249] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[planner_server-5] [INFO] [1791795890.289622026] [planner_server]: 
+[planner_server-5] 	planner_server lifecycle node launched. 
+[planner_server-5] 	Waiting on external lifecycle transitions to activate
+[planner_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[behavior_server-6] [INFO] [1791795890.289857320] [behavior_server]: 
+[behavior_server-6] 	behavior_server lifecycle node launched. 
+[behavior_server-6] 	Waiting on external lifecycle transitions to activate
+[behavior_server-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-5] [INFO] [1791795890.290805556] [planner_server]: Creating
+[bt_navigator-7] [INFO] [1791795890.292081747] [bt_navigator]: 
+[bt_navigator-7] 	bt_navigator lifecycle node launched. 
+[bt_navigator-7] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-7] [INFO] [1791795890.292159009] [bt_navigator]: Creating
+[controller_server-4] [INFO] [1791795890.294370218] [controller_server]: 
+[controller_server-4] 	controller_server lifecycle node launched. 
+[controller_server-4] 	Waiting on external lifecycle transitions to activate
+[controller_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-3] [INFO] [1791795890.294585525] [amcl]: 
+[amcl-3] 	amcl lifecycle node launched. 
+[amcl-3] 	Waiting on external lifecycle transitions to activate
+[amcl-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-3] [INFO] [1791795890.294920606] [amcl]: Creating
+[planner_server-5] [INFO] [1791795890.295982496] [global_costmap.global_costmap]: 
+[planner_server-5] 	global_costmap lifecycle node launched. 
+[planner_server-5] 	Waiting on external lifecycle transitions to activate
+[planner_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-5] [INFO] [1791795890.296300345] [global_costmap.global_costmap]: Creating Costmap
+[controller_server-4] [INFO] [1791795890.297528666] [controller_server]: Creating controller server
+[map_server-2] [INFO] [1791795890.298288770] [map_server]: 
+[map_server-2] 	map_server lifecycle node launched. 
+[map_server-2] 	Waiting on external lifecycle transitions to activate
+[map_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-2] [INFO] [1791795890.298365058] [map_server]: Creating
+[lifecycle_manager-8] [INFO] [1791795890.301812438] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-8] [INFO] [1791795890.301861615] [lifecycle_manager_navigation]: [34m[1mConfiguring map_server[0m[0m
+[controller_server-4] [INFO] [1791795890.301903259] [local_costmap.local_costmap]: 
+[controller_server-4] 	local_costmap lifecycle node launched. 
+[controller_server-4] 	Waiting on external lifecycle transitions to activate
+[controller_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-2] [INFO] [1791795890.302010290] [map_server]: Configuring
+[map_server-2] [INFO] [1791795890.302046863] [map_io]: Loading yaml file: /home/ubuntu22/rm_nav_ws/install/rmua19_nav/share/rmua19_nav/maps/rmua19_field.yaml
+[map_server-2] [INFO] [1791795890.302195714] [map_io]: resolution: 0.05
+[map_server-2] [INFO] [1791795890.302199619] [map_io]: origin[0]: -4.6
+[map_server-2] [INFO] [1791795890.302201879] [map_io]: origin[1]: -3.1
+[map_server-2] [INFO] [1791795890.302204145] [map_io]: origin[2]: 0
+[map_server-2] [INFO] [1791795890.302206215] [map_io]: free_thresh: 0.196
+[map_server-2] [INFO] [1791795890.302208176] [map_io]: occupied_thresh: 0.65
+[map_server-2] [INFO] [1791795890.302210347] [map_io]: mode: trinary
+[map_server-2] [INFO] [1791795890.302213173] [map_io]: negate: 0
+[controller_server-4] [INFO] [1791795890.302234981] [local_costmap.local_costmap]: Creating Costmap
+[map_server-2] [INFO] [1791795890.302344372] [map_io]: Loading image_file: /home/ubuntu22/rm_nav_ws/install/rmua19_nav/share/rmua19_nav/maps/rmua19_field.pgm
+[map_server-2] [INFO] [1791795890.303734951] [map_io]: Read map /home/ubuntu22/rm_nav_ws/install/rmua19_nav/share/rmua19_nav/maps/rmua19_field.pgm: 184 X 124 map @ 0.05 m/cell
+[lifecycle_manager-8] [INFO] [1791795890.305576945] [lifecycle_manager_navigation]: [34m[1mConfiguring amcl[0m[0m
+[amcl-3] [INFO] [1791795890.305683048] [amcl]: Configuring
+[amcl-3] [INFO] [1791795890.305734957] [amcl]: initTransforms
+[amcl-3] [INFO] [1791795890.309090461] [amcl]: initPubSub
+[amcl-3] [INFO] [1791795890.310654426] [amcl]: Subscribed to map topic.
+[lifecycle_manager-8] [INFO] [1791795890.311680256] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-4] [INFO] [1791795890.311857485] [controller_server]: Configuring controller interface
+[controller_server-4] [INFO] [1791795890.311919373] [controller_server]: getting goal checker plugins..
+[controller_server-4] [INFO] [1791795890.311958041] [controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-4] [INFO] [1791795890.311977345] [local_costmap.local_costmap]: Configuring
+[controller_server-4] [INFO] [1791795890.314070822] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-4] [INFO] [1791795890.315813525] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-4] [INFO] [1791795890.316857500] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-4] [INFO] [1791795890.316869469] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-4] [INFO] [1791795890.317061507] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-4] [INFO] [1791795890.320068177] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-4] [INFO] [1791795890.320354988] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-4] [INFO] [1791795890.320433545] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[controller_server-4] [INFO] [1791795890.321322659] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[controller_server-4] [INFO] [1791795890.321520316] [controller_server]: Setting transform_tolerance to 0.500000
+[controller_server-4] [INFO] [1791795890.324639267] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[controller_server-4] [INFO] [1791795890.324803375] [controller_server]: Critic plugin initialized
+[controller_server-4] [INFO] [1791795890.324841097] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[controller_server-4] [INFO] [1791795890.324961218] [controller_server]: Critic plugin initialized
+[controller_server-4] [INFO] [1791795890.324991674] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[controller_server-4] [INFO] [1791795890.325035828] [controller_server]: Critic plugin initialized
+[controller_server-4] [INFO] [1791795890.325066274] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[controller_server-4] [INFO] [1791795890.325148638] [controller_server]: Critic plugin initialized
+[controller_server-4] [INFO] [1791795890.325178053] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[controller_server-4] [INFO] [1791795890.325254908] [controller_server]: Critic plugin initialized
+[controller_server-4] [INFO] [1791795890.325283816] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[controller_server-4] [INFO] [1791795890.325343623] [controller_server]: Critic plugin initialized
+[controller_server-4] [INFO] [1791795890.325373334] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[controller_server-4] [INFO] [1791795890.325430084] [controller_server]: Critic plugin initialized
+[controller_server-4] [INFO] [1791795890.325436180] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-8] [INFO] [1791795890.327548642] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-5] [INFO] [1791795890.327680704] [planner_server]: Configuring
+[planner_server-5] [INFO] [1791795890.327715124] [global_costmap.global_costmap]: Configuring
+[planner_server-5] [INFO] [1791795890.330488824] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-5] [INFO] [1791795890.332192971] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-5] [INFO] [1791795890.332785232] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-5] [INFO] [1791795890.332796678] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-5] [INFO] [1791795890.332981954] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-5] [INFO] [1791795890.334141181] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-5] [INFO] [1791795890.334153425] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-5] [INFO] [1791795890.334375372] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-5] [INFO] [1791795890.337557895] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[planner_server-5] [INFO] [1791795890.337573632] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-5] [INFO] [1791795890.337714168] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-8] [INFO] [1791795890.340375488] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-6] [INFO] [1791795890.340502191] [behavior_server]: Configuring
+[behavior_server-6] [INFO] [1791795890.343871619] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[behavior_server-6] [INFO] [1791795890.344287242] [behavior_server]: Configuring spin
+[behavior_server-6] [INFO] [1791795890.345781787] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[behavior_server-6] [INFO] [1791795890.346154709] [behavior_server]: Configuring backup
+[behavior_server-6] [INFO] [1791795890.347279329] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[behavior_server-6] [INFO] [1791795890.347648195] [behavior_server]: Configuring drive_on_heading
+[behavior_server-6] [INFO] [1791795890.349197500] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+[behavior_server-6] [INFO] [1791795890.350589415] [behavior_server]: Configuring assisted_teleop
+[behavior_server-6] [INFO] [1791795890.352762780] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[behavior_server-6] [INFO] [1791795890.353112732] [behavior_server]: Configuring wait
+[lifecycle_manager-8] [INFO] [1791795890.354410314] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-7] [INFO] [1791795890.354542783] [bt_navigator]: Configuring
+[lifecycle_manager-8] [INFO] [1791795890.380401191] [lifecycle_manager_navigation]: [34m[1mActivating map_server[0m[0m
+[map_server-2] [INFO] [1791795890.380500014] [map_server]: Activating
+[map_server-2] [INFO] [1791795890.380665432] [map_server]: Creating bond (map_server) to lifecycle manager.
+[amcl-3] [INFO] [1791795890.380755317] [amcl]: Received a 184 X 124 map @ 0.050 m/pix
+[planner_server-5] [INFO] [1791795890.380771713] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 184 X 124 at 0.050000 m/pix
+[lifecycle_manager-8] [INFO] [1791795890.482820218] [lifecycle_manager_navigation]: Server map_server connected with bond.
+[lifecycle_manager-8] [INFO] [1791795890.482903018] [lifecycle_manager_navigation]: [34m[1mActivating amcl[0m[0m
+[amcl-3] [INFO] [1791795890.483359693] [amcl]: Activating
+[amcl-3] [INFO] [1791795890.483460022] [amcl]: initialPoseReceived
+[amcl-3] [INFO] [1791795890.483668293] [amcl]: Setting pose (2.186000): -3.500 2.000 0.000
+[amcl-3] [INFO] [1791795890.485339265] [amcl]: Creating bond (amcl) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1791795890.589817955] [lifecycle_manager_navigation]: Server amcl connected with bond.
+[lifecycle_manager-8] [INFO] [1791795890.589893341] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-4] [INFO] [1791795890.590233485] [controller_server]: Activating
+[controller_server-4] [INFO] [1791795890.590315497] [local_costmap.local_costmap]: Activating
+[controller_server-4] [INFO] [1791795890.590333663] [local_costmap.local_costmap]: Checking transform
+[controller_server-4] [INFO] [1791795890.590369569] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-4] [INFO] [1791795891.090428717] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-4] [INFO] [1791795891.590419335] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-4] [INFO] [1791795892.090419438] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-4] [INFO] [1791795892.590664166] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-4] [INFO] [1791795893.090471429] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[amcl-3] [INFO] [1791795893.528014159] [amcl]: createLaserObject
+[controller_server-4] [INFO] [1791795893.590614319] [local_costmap.local_costmap]: start
+[controller_server-4] [INFO] [1791795893.791808603] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1791795893.897630271] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-8] [INFO] [1791795893.897738594] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-5] [INFO] [1791795893.898036571] [planner_server]: Activating
+[planner_server-5] [INFO] [1791795893.898099116] [global_costmap.global_costmap]: Activating
+[planner_server-5] [INFO] [1791795893.898112299] [global_costmap.global_costmap]: Checking transform
+[planner_server-5] [INFO] [1791795893.898190436] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 4.437000 but the earliest data is at time 5.406000, when looking up transform from frame [base_link] to frame [map]
+[planner_server-5] [INFO] [1791795894.398238052] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 4.794000 but the earliest data is at time 5.406000, when looking up transform from frame [base_link] to frame [map]
+[planner_server-5] [INFO] [1791795894.898209907] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 5.294000 but the earliest data is at time 5.406000, when looking up transform from frame [base_link] to frame [map]
+[planner_server-5] [INFO] [1791795895.398337025] [global_costmap.global_costmap]: start
+[planner_server-5] [INFO] [1791795896.449237227] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-5] [INFO] [1791795896.450187393] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1791795896.553891043] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-8] [INFO] [1791795896.553952984] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-6] [INFO] [1791795896.554371183] [behavior_server]: Activating
+[behavior_server-6] [INFO] [1791795896.554429447] [behavior_server]: Activating spin
+[behavior_server-6] [INFO] [1791795896.554458802] [behavior_server]: Activating backup
+[behavior_server-6] [INFO] [1791795896.554479496] [behavior_server]: Activating drive_on_heading
+[behavior_server-6] [INFO] [1791795896.554499019] [behavior_server]: Activating assisted_teleop
+[behavior_server-6] [INFO] [1791795896.554518780] [behavior_server]: Activating wait
+[behavior_server-6] [INFO] [1791795896.554544950] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1791795896.659465910] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-8] [INFO] [1791795896.659517034] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-7] [INFO] [1791795896.659814945] [bt_navigator]: Activating
+[bt_navigator-7] [INFO] [1791795896.707466873] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[amcl-3] [INFO] [1791795896.793670322] [amcl]: Message Filter dropping message: frame 'red_standard_robot1/front_rplidar_a2/front_rplidar_a2' at time 6.200 for reason 'discarding message because the queue is full'
+[lifecycle_manager-8] [INFO] [1791795896.811640841] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-8] [INFO] [1791795896.811691122] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-8] [INFO] [1791795896.811699886] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[controller_server-4] [INFO] [1791795900.696337440] [local_costmap.local_costmap]: Message Filter dropping message: frame 'red_standard_robot1/front_rplidar_a2/front_rplidar_a2' at time 6.100 for reason 'discarding message because the queue is full'
+[planner_server-5] [INFO] [1791795900.696342082] [global_costmap.global_costmap]: Message Filter dropping message: frame 'red_standard_robot1/front_rplidar_a2/front_rplidar_a2' at time 6.100 for reason 'discarding message because the queue is full'
+[bt_navigator-7] [INFO] [1791795906.341513591] [bt_navigator]: Begin navigating from current location (-3.50, 2.00) to (3.50, -2.00)
+[controller_server-4] [INFO] [1791795906.362883560] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [WARN] [1791795906.362958591] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[controller_server-4] [INFO] [1791795907.413287287] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1791795908.463327078] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1791795909.463319806] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1791795910.190784396] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-3.80, -1.05) to (-0.83, 1.93). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795910.390808305] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-3.65, -1.05) to (-0.68, 1.93). The costmap cannot raytrace for it.
+[controller_server-4] [INFO] [1791795910.513310983] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1791795910.590753345] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-3.45, -1.10) to (-0.48, 1.88). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795910.790770935] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-3.30, -1.10) to (-0.33, 1.88). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795910.990766231] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-3.15, -1.15) to (-0.18, 1.82). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795911.190792771] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-3.00, -1.20) to (-0.03, 1.77). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795911.390796289] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-2.85, -1.30) to (0.12, 1.67). The costmap cannot raytrace for it.
+[controller_server-4] [INFO] [1791795911.513316980] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1791795911.590763634] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-2.75, -1.35) to (0.22, 1.62). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795911.790805220] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-2.60, -1.45) to (0.37, 1.52). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795911.990825183] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-2.45, -1.55) to (0.52, 1.42). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795912.190782318] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-2.35, -1.65) to (0.62, 1.32). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795912.390792638] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-2.20, -1.70) to (0.77, 1.27). The costmap cannot raytrace for it.
+[planner_server-5] [WARN] [1791795912.522366506] [planner_server]: GridBased: failed to create plan with tolerance 0.50.
+[planner_server-5] [WARN] [1791795912.522451399] [planner_server]: Planning algorithm GridBased failed to generate a valid path to (3.50, -2.00)
+[planner_server-5] [WARN] [1791795912.522479180] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-5] [INFO] [1791795912.542176448] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[controller_server-4] [WARN] [1791795912.590796619] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-2.10, -1.80) to (0.87, 1.17). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795912.790812264] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-1.95, -1.90) to (1.02, 1.07). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795912.990783662] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-1.80, -1.95) to (1.17, 1.02). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795913.190764727] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-1.65, -2.00) to (1.32, 0.97). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795913.390789278] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-1.50, -2.10) to (1.47, 0.87). The costmap cannot raytrace for it.
+[controller_server-4] [INFO] [1791795913.463313275] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1791795913.590761692] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-1.35, -2.15) to (1.62, 0.82). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795913.790783150] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-1.20, -2.15) to (1.77, 0.82). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795913.990783594] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-1.05, -2.20) to (1.92, 0.77). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795914.190790924] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-0.90, -2.25) to (2.07, 0.72). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795914.390767153] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-0.75, -2.25) to (2.22, 0.72). The costmap cannot raytrace for it.
+[controller_server-4] [INFO] [1791795914.463321317] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1791795914.590774427] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-0.55, -2.25) to (2.42, 0.72). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795914.790767872] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-0.40, -2.30) to (2.57, 0.67). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795914.990801125] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-0.25, -2.30) to (2.72, 0.67). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795915.190757308] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (-0.10, -2.30) to (2.87, 0.67). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795915.390768672] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (0.05, -2.35) to (3.02, 0.62). The costmap cannot raytrace for it.
+[controller_server-4] [INFO] [1791795915.513308960] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1791795915.590765503] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (0.20, -2.35) to (3.17, 0.62). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795915.790752015] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (0.40, -2.35) to (3.37, 0.62). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795915.990785456] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (0.55, -2.35) to (3.52, 0.62). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795916.190754239] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (0.70, -2.35) to (3.67, 0.62). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795916.390781613] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (0.85, -2.35) to (3.82, 0.62). The costmap cannot raytrace for it.
+[controller_server-4] [INFO] [1791795916.513297696] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1791795916.590786583] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (1.00, -2.40) to (3.97, 0.58). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795916.790784283] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (1.15, -2.45) to (4.12, 0.53). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795916.990759532] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (1.30, -2.50) to (4.27, 0.48). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795917.190781822] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (1.45, -2.55) to (4.42, 0.43). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795917.390792089] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (1.55, -2.65) to (4.52, 0.33). The costmap cannot raytrace for it.
+[controller_server-4] [INFO] [1791795917.563321848] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1791795917.590814749] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (1.65, -2.70) to (4.62, 0.28). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795917.790775010] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (1.75, -2.80) to (4.72, 0.18). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795917.990759539] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (1.80, -2.85) to (4.77, 0.13). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795918.190759626] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (1.85, -2.95) to (4.82, 0.03). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795918.390786175] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (1.90, -3.00) to (4.87, -0.02). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795918.590811905] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (1.95, -3.05) to (4.92, -0.07). The costmap cannot raytrace for it.
+[controller_server-4] [INFO] [1791795918.613300377] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1791795918.790797111] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (1.95, -3.10) to (4.92, -0.12). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795918.990759958] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.00, -3.15) to (4.97, -0.17). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795919.190780934] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.00, -3.20) to (4.97, -0.22). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795919.390783773] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.00, -3.20) to (4.97, -0.22). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795919.590787803] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.00, -3.25) to (4.97, -0.27). The costmap cannot raytrace for it.
+[controller_server-4] [INFO] [1791795919.613305217] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1791795919.790758312] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.00, -3.25) to (4.97, -0.27). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795919.990751758] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.30) to (5.02, -0.32). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795920.190802819] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.30) to (5.02, -0.32). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795920.390791968] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795920.590823300] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [INFO] [1791795920.663311421] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1791795920.790752864] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795920.990776363] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795921.190775680] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795921.390756109] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795921.590836289] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [INFO] [1791795921.663310861] [controller_server]: Passing new path to controller.
+[controller_server-4] [WARN] [1791795921.790824432] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795921.990785171] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795922.190783820] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795922.390791475] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795922.590783607] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795922.790760555] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795922.990794700] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795923.190756223] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795923.390775353] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795923.590753334] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795923.790808695] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795923.990758287] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795924.190791079] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795924.390796720] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795924.590803118] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [WARN] [1791795924.790790839] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.
+[controller_server-4] [INFO] [1791795924.919077839] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1791795924.951821998] [bt_navigator]: Goal succeeded
+[controller_server-4] [WARN] [1791795924.990802376] [local_costmap.local_costmap]: Sensor origin at (-3.35, 2.00) is out of map bounds (2.05, -3.35) to (5.02, -0.37). The costmap cannot raytrace for it.

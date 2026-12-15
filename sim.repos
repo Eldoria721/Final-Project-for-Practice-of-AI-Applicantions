@@ -1,0 +1,23 @@
+# 仿真侧第三方依赖（RoboMaster-OSS），版本固定为实验时使用的提交。
+# 用法: cd <工作空间>/src && vcs import < sim.repos   （需要 sudo apt install python3-vcstool）
+repositories:
+  rmoss_core:
+    type: git
+    url: https://github.com/robomaster-oss/rmoss_core
+    version: 8209ec517dfbb7ecac613cf0c9534d67ff918b7d
+  rmoss_interfaces:
+    type: git
+    url: https://github.com/robomaster-oss/rmoss_interfaces
+    version: b1c6c2980b1a6341bfb2b19e873584f0129f5b22
+  rmoss_gazebo:
+    type: git
+    url: https://github.com/robomaster-oss/rmoss_gazebo
+    version: 49fb987c31bf583e0ea6512927f038e196f18920
+  rmoss_gz_resources:
+    type: git
+    url: https://github.com/robomaster-oss/rmoss_gz_resources
+    version: 5af64d34ed26d8215cef2c49f6c1c4fe7e05ad8b
+  rmua19_gazebo_simulator:
+    type: git
+    url: https://github.com/robomaster-oss/rmua19_gazebo_simulator
+    version: 81a5bf7b87d18514541b5bb2e896d2019b19f74a

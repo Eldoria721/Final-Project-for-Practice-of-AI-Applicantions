@@ -1,0 +1,1 @@
+{"run": 13, "success": true, "csv": "repeat_results/traj_13.csv", "odom_path_len_m": 8.407, "odom_final_error_m": 0.1314, "odom_end": [3.4179, 2.1026, -0.2332], "reach_015m_s": 13.03, "odom_samples": 322, "amcl_final_error_m": 0.1658, "amcl_end": [3.3575, 2.0847, -0.2349], "amcl_samples": 27}

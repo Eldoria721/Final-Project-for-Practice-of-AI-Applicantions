@@ -1,0 +1,64 @@
+[INFO] [launch]: All log files can be found below /home/ubuntu/.ros/log/2026-12-08-10-28-57-898584-jetauto-654
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [apply_calib-1]: process started with pid [946]
+[INFO] [complementary_filter_node-2]: process started with pid [948]
+[INFO] [joint_state_publisher-3]: process started with pid [950]
+[INFO] [robot_state_publisher-4]: process started with pid [952]
+[INFO] [ros_robot_controller-5]: process started with pid [954]
+[INFO] [odom_publisher-6]: process started with pid [956]
+[INFO] [ekf_node-7]: process started with pid [958]
+[INFO] [servo_controller-8]: process started with pid [960]
+[INFO] [component_container-9]: process started with pid [962]
+[INFO] [sllidar_node-10]: process started with pid [964]
+[INFO] [scan_to_scan_filter_chain-11]: process started with pid [967]
+[INFO] [joystick_control-12]: process started with pid [974]
+[INFO] [init_pose-13]: process started with pid [983]
+[component_container-9] [0m[INFO] [1796725742.239180788] [depth_cam.camera_container]: Load Library: /home/ubuntu/third_party_ros2/orbbec_ws/install/orbbec_camera/lib/liborbbec_camera.so[0m
+[sllidar_node-10] [0m[INFO] [1796725742.409233354] [sllidar_node]: SLLidar running on ROS2 package SLLidar.ROS2 SDK Version:1.0.1, SLLIDAR SDK Version:2.1.0[0m
+[sllidar_node-10] [0m[INFO] [1796725742.438762702] [sllidar_node]: SLLidar S/N: 539BFA92C3E49EC6A5EB9AF3C5465566[0m
+[sllidar_node-10] [0m[INFO] [1796725742.438876036] [sllidar_node]: Firmware Ver: 1.29[0m
+[sllidar_node-10] [0m[INFO] [1796725742.438915776] [sllidar_node]: Hardware Rev: 7[0m
+[sllidar_node-10] [0m[INFO] [1796725742.441728861] [sllidar_node]: SLLidar health status : 0[0m
+[sllidar_node-10] [0m[INFO] [1796725742.441838393] [sllidar_node]: SLLidar health status : OK.[0m
+[robot_state_publisher-4] [0m[INFO] [1796725742.454339645] [robot_state_publisher]: got segment back_shell_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796725742.454676261] [robot_state_publisher]: got segment base_footprint[0m
+[robot_state_publisher-4] [0m[INFO] [1796725742.454731001] [robot_state_publisher]: got segment base_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796725742.454763814] [robot_state_publisher]: got segment depth_cam_frame[0m
+[robot_state_publisher-4] [0m[INFO] [1796725742.454793814] [robot_state_publisher]: got segment depth_cam_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796725742.454822043] [robot_state_publisher]: got segment imu_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796725742.454849595] [robot_state_publisher]: got segment lidar_frame[0m
+[robot_state_publisher-4] [0m[INFO] [1796725742.454876991] [robot_state_publisher]: got segment lidar_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796725742.454904075] [robot_state_publisher]: got segment lidar_sim_frame[0m
+[robot_state_publisher-4] [0m[INFO] [1796725742.454931575] [robot_state_publisher]: got segment mic_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796725742.454958138] [robot_state_publisher]: got segment screen_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796725742.454983867] [robot_state_publisher]: got segment speaker_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796725742.455009961] [robot_state_publisher]: got segment wheel_left_back_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796725742.455037565] [robot_state_publisher]: got segment wheel_left_front_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796725742.455064596] [robot_state_publisher]: got segment wheel_right_back_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796725742.455091003] [robot_state_publisher]: got segment wheel_right_front_link[0m
+[complementary_filter_node-2] [0m[INFO] [1796725742.554660553] [imu_filter]: Starting ComplementaryFilterROS[0m
+[sllidar_node-10] [0m[INFO] [1796725742.684806539] [sllidar_node]: current scan mode: Sensitivity, sample rate: 8 Khz, max_distance: 12.0 m, scan frequency:10.0 Hz, [0m
+[joint_state_publisher-3] [0m[INFO] [1796725744.734191822] [joint_state_publisher]: Waiting for robot_description to be published on the robot_description topic...[0m
+[component_container-9] [0m[INFO] [1796725746.390339153] [depth_cam.camera_container]: Found class: rclcpp_components::NodeFactoryTemplate<orbbec_camera::OBCameraNodeDriver>[0m
+[component_container-9] [0m[INFO] [1796725746.394986256] [depth_cam.camera_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<orbbec_camera::OBCameraNodeDriver>[0m
+[apply_calib-1] [0m[INFO] [1796725746.479037393] [imu_calib]: Calibrating gyros; do not move the IMU[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/depth_cam/depth_cam' in container '/depth_cam/camera_container'
+[component_container-9] [0m[INFO] [1796725746.569102046] [depth_cam.depth_cam]: queryDevice :No Device found, using usb event to trigger  OBCameraNodeDriver::onDeviceConnected[0m
+[odom_publisher-6] [0m[INFO] [1796725746.697133526] [odom_publisher]: [1;32m1.000000 1.040000[0m[0m
+[odom_publisher-6] [0m[INFO] [1796725746.758174566] [odom_publisher]: [1;32mstart[0m[0m
+[ros_robot_controller-5] [0m[INFO] [1796725747.435785860] [ros_robot_controller]: [1;32mstart[0m[0m
+[servo_controller-8] [0m[INFO] [1796725747.929737052] [servo_manager]: [1;32mstart[0m[0m
+[INFO] [sync_slam_toolbox_node-14]: process started with pid [1119]
+[joystick_control-12] [0m[INFO] [1796725748.054546013] [joystick_control]: [1;32m0.2[0m[0m
+[apply_calib-1] [0m[INFO] [1796725748.212375056] [imu_calib]: Gyro calibration complete! (bias = [-0.219, 0.208, -0.002])[0m
+[joystick_control-12] [0m[INFO] [1796725748.226366261] [joystick_control]: [1;32mstart[0m[0m
+[sync_slam_toolbox_node-14] [0m[INFO] [1796725748.377797309] [slam_toolbox]: Node using stack size 40000000[0m
+[sync_slam_toolbox_node-14] [0m[INFO] [1796725748.675447092] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver[0m
+[sync_slam_toolbox_node-14] [0m[INFO] [1796725748.678175802] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.[0m
+[servo_controller-8] [0m[INFO] [1796725748.902886114] [controller_manager]: [1;32mstart[0m[0m
+[sync_slam_toolbox_node-14] Registering sensor: [Custom Described Lidar]
+[init_pose-13] [0m[INFO] [1796725750.250891168] [init_pose]: [1;32mstart[0m[0m
+[sync_slam_toolbox_node-14] [0m[INFO] [1796727559.864269770] [slam_toolbox]: Message Filter dropping message: frame 'lidar_frame' at time 1796727559.693 for reason 'discarding message because the queue is full'[0m
+[sync_slam_toolbox_node-14] [0m[INFO] [1796727813.124109536] [slam_toolbox]: Message Filter dropping message: frame 'lidar_frame' at time 1796727812.974 for reason 'discarding message because the queue is full'[0m
+[sync_slam_toolbox_node-14] [0m[INFO] [1796728264.852220346] [slam_toolbox]: Message Filter dropping message: frame 'lidar_frame' at time 1796728264.696 for reason 'discarding message because the queue is full'[0m
+[sync_slam_toolbox_node-14] [0m[INFO] [1796728264.920999343] [slam_toolbox]: Message Filter dropping message: frame 'lidar_frame' at time 1796728264.770 for reason 'discarding message because the queue is full'[0m

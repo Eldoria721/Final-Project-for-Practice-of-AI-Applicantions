@@ -1,0 +1,17 @@
+# 脚本和补丁统一用 LF 换行，保证在 Linux 上可直接执行、可直接打补丁
+*.sh     text eol=lf
+*.py     text eol=lf
+*.patch  text eol=lf
+*.repos  text eol=lf
+
+# 以下类型按二进制处理，禁止任何换行符转换
+*.pgm   binary
+*.png   binary
+*.jpg   binary
+*.npz   binary
+*.npy   binary
+*.pkl   binary
+*.zip   binary
+*.pdf   binary
+*.docx  binary
+*.pptx  binary

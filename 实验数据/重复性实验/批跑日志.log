@@ -1,0 +1,36 @@
+=== 重复性实验：A(-3.5,-2.0) -> B(3.5,2.0)，共 15 次 ===
+runner=/home/ubuntu22/stand_up_v2/路线B_学习型对照/gazebo/run_dwb_gazebo.sh
+outroot=/home/ubuntu22/stand_up_v2/中期答辩/重复性实验
+start=2026-10-14 18:12:39
+>>> [n01] 2026-10-14 18:12:39 开始
+    [n01] 2026-10-14 18:13:29 -> {"result": "succeeded", "steps": 128, "final_dist_to_goal": 0.2009, "final_x": 3.3162, "final_y": 2.0811}
+>>> [n02] 2026-10-14 18:13:29 开始
+    [n02] 2026-10-14 18:14:19 -> {"result": "succeeded", "steps": 126, "final_dist_to_goal": 0.1459, "final_x": 3.3683, "final_y": 2.0626}
+>>> [n03] 2026-10-14 18:14:19 开始
+    [n03] 2026-10-14 18:15:10 -> {"result": "succeeded", "steps": 123, "final_dist_to_goal": 0.1634, "final_x": 3.3551, "final_y": 2.0755}
+>>> [n04] 2026-10-14 18:15:10 开始
+    [n04] 2026-10-14 18:16:03 -> {"result": "succeeded", "steps": 128, "final_dist_to_goal": 0.1734, "final_x": 3.3609, "final_y": 2.1036}
+>>> [n05] 2026-10-14 18:16:03 开始
+    [n05] 2026-10-14 18:18:48 -> {"result": "succeeded", "steps": 127, "final_dist_to_goal": 0.1409, "final_x": 3.3796, "final_y": 2.0732}
+>>> [n06] 2026-10-14 18:18:48 开始
+    [n06] 2026-10-14 18:19:40 -> {"result": "succeeded", "steps": 127, "final_dist_to_goal": 0.1654, "final_x": 3.3629, "final_y": 2.0925}
+>>> [n07] 2026-10-14 18:19:40 开始
+    [n07] 2026-10-14 18:20:35 -> {"result": "succeeded", "steps": 159, "final_dist_to_goal": 0.1315, "final_x": 3.3924, "final_y": 2.0757}
+>>> [n08] 2026-10-14 18:20:35 开始
+    [n08] 2026-10-14 18:21:27 -> {"result": "succeeded", "steps": 142, "final_dist_to_goal": 0.1063, "final_x": 3.4071, "final_y": 2.0516}
+>>> [n09] 2026-10-14 18:21:27 开始
+    [n09] 2026-10-14 18:22:17 -> {"result": "succeeded", "steps": 127, "final_dist_to_goal": 0.1771, "final_x": 3.3529, "final_y": 2.0985}
+>>> [n10] 2026-10-14 18:22:17 开始
+    [n10] 2026-10-14 18:23:09 -> {"result": "succeeded", "steps": 130, "final_dist_to_goal": 0.1704, "final_x": 3.3477, "final_y": 2.0764}
+>>> [n11] 2026-10-14 18:23:09 开始
+    [n11] 2026-10-14 18:24:02 -> {"result": "succeeded", "steps": 164, "final_dist_to_goal": 0.1158, "final_x": 3.4047, "final_y": 2.0657}
+>>> [n12] 2026-10-14 18:24:02 开始
+    [n12] 2026-10-14 18:24:52 -> {"result": "succeeded", "steps": 136, "final_dist_to_goal": 0.1471, "final_x": 3.3726, "final_y": 2.0736}
+>>> [n13] 2026-10-14 18:24:52 开始
+    [n13] 2026-10-14 18:25:45 -> {"result": "succeeded", "steps": 145, "final_dist_to_goal": 0.1615, "final_x": 3.3627, "final_y": 2.0851}
+>>> [n14] 2026-10-14 18:25:45 开始
+    [n14] 2026-10-14 18:26:33 -> {"result": "succeeded", "steps": 117, "final_dist_to_goal": 0.101, "final_x": 3.419, "final_y": 2.0603}
+>>> [n15] 2026-10-14 18:26:33 开始
+    [n15] 2026-10-14 18:27:27 -> {"result": "succeeded", "steps": 142, "final_dist_to_goal": 0.1042, "final_x": 3.4077, "final_y": 2.0484}
+=== 全部完成 2026-10-14 18:27:27 ===
+下一步：python3 summarize_repeat.py --root /home/ubuntu22/stand_up_v2/中期答辩/重复性实验

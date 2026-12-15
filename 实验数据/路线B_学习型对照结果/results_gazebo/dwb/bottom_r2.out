@@ -1,0 +1,4 @@
+[run_dwb_gazebo] start=(-3.5,-2.0) goal=(3.5,-2.0)
+[run_dwb_gazebo] sim topics ready (waited 1s)
+[run_dwb_gazebo] nav2 active=0 (waited 60s)
+[run_dwb_gazebo] Nav2 未就绪，退出

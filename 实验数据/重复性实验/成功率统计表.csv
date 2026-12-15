@@ -1,0 +1,16 @@
+﻿run,result,task_success,reached_015,final_error_m,arrival_time_s,nav_time_s,path_length_m,mean_speed_mps,max_speed_mps,min_clearance_m,collision,steps
+A2B_n01,succeeded,True,False,0.2009,,12.685,8.288,0.653,0.8,0.0149,False,128
+A2B_n02,succeeded,True,True,0.1458,12.495,12.495,8.371,0.67,0.801,0.018,False,126
+A2B_n03,succeeded,True,False,0.1634,,12.195,8.291,0.68,0.8,0.0076,False,123
+A2B_n04,succeeded,True,False,0.1734,,12.691,8.332,0.657,0.8,0.0139,False,128
+A2B_n05,succeeded,True,True,0.1409,12.597,12.597,8.408,0.668,0.8,0.0157,False,127
+A2B_n06,succeeded,True,False,0.1654,,12.584,8.353,0.664,0.8,0.0186,False,127
+A2B_n07,succeeded,True,True,0.1316,12.988,15.78,8.383,0.531,0.8,0.023,False,159
+A2B_n08,succeeded,True,True,0.1063,12.788,14.087,8.388,0.595,0.801,0.0153,False,142
+A2B_n09,succeeded,True,False,0.177,,12.599,8.33,0.661,0.801,0.0293,False,127
+A2B_n10,succeeded,True,False,0.1704,,12.894,8.324,0.646,0.801,0.0146,False,130
+A2B_n11,succeeded,True,True,0.1158,13.097,16.297,8.606,0.528,0.8,0.022,False,164
+A2B_n12,succeeded,True,True,0.1471,12.188,13.488,7.782,0.577,0.801,0.0119,False,136
+A2B_n13,succeeded,True,False,0.1615,,14.391,8.397,0.583,0.801,0.0093,False,145
+A2B_n14,succeeded,True,True,0.101,11.194,11.594,7.82,0.674,0.801,0.0196,False,117
+A2B_n15,succeeded,True,True,0.1042,12.597,14.096,8.382,0.595,0.808,0.0156,False,142

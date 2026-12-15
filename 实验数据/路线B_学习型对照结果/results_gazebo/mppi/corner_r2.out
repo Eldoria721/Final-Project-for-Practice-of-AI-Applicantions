@@ -1,0 +1,10 @@
+[run_dwb_gazebo] start=(-3.5,2.0) goal=(3.0,0.0)
+[run_dwb_gazebo] nav2_params=/home/ubuntu22/stand_up_v2/路线B_学习型对照/gazebo/nav2_params_mppi.yaml
+[run_dwb_gazebo] 启动仿真 ...
+[run_dwb_gazebo] sim topics ready (waited 1s)
+[run_dwb_gazebo] 启动 Nav2 ...
+[run_dwb_gazebo] 使用自定义 Nav2 参数：/home/ubuntu22/stand_up_v2/路线B_学习型对照/gazebo/nav2_params_mppi.yaml
+[run_dwb_gazebo] nav2 active=1
+[run_dwb_gazebo] status:
+{"result": "succeeded", "steps": 191, "final_dist_to_goal": 0.0605, "final_x": 3.0037, "final_y": -0.0604}
+[run_dwb_gazebo] done. outdir=results_gazebo/mppi/corner_r2

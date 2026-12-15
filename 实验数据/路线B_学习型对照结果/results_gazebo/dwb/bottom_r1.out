@@ -1,0 +1,6 @@
+[run_dwb_gazebo] start=(-3.5,-2.0) goal=(3.5,-2.0)
+[run_dwb_gazebo] sim topics ready (waited 1s)
+[run_dwb_gazebo] nav2 active=1 (waited 2s)
+[run_dwb_gazebo] status:
+{"result": "succeeded", "steps": 230, "final_dist_to_goal": 0.0579, "final_x": 3.5475, "final_y": -1.9669}
+[run_dwb_gazebo] done. outdir=/home/ubuntu22/stand_up_v2/路线B_学习型对照/results_gazebo/dwb/bottom_r1

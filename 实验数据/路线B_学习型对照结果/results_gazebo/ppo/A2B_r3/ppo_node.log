@@ -1,0 +1,3 @@
+[INFO] [1791795858.432191820] [ppo_nav]: policy loaded: field  vmax=0.8 wmax=1.8 range=5.0  goal(odom)=[3.5 2. ]
+[INFO] [1791795860.251078759] [ppo_nav]: PPO 控制循环开始
+[INFO] [1791795878.651954119] [ppo_nav]: 结束：success  步数=185  终点距离=0.276 m

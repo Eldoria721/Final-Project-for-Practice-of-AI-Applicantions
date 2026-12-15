@@ -1,0 +1,49 @@
+{
+  "goal": [
+    3.5,
+    2.0
+  ],
+  "odom": {
+    "samples": 324,
+    "start": [
+      -3.5,
+      -2.0,
+      0.0
+    ],
+    "end": [
+      3.3775,
+      2.0622,
+      -0.0321
+    ],
+    "path_length_m": 8.342,
+    "duration_s": 20.1,
+    "final_error_m": 0.137,
+    "mean_speed_mps": 0.729,
+    "max_speed_mps": 0.84
+  },
+  "map": {
+    "samples": 26,
+    "start": [
+      -3.2355,
+      -1.9813,
+      0.103
+    ],
+    "end": [
+      3.241,
+      2.0323,
+      0.062
+    ],
+    "path_length_m": 7.91,
+    "duration_s": 11.3,
+    "final_error_m": 0.261,
+    "mean_speed_mps": 0.727,
+    "max_speed_mps": 0.84
+  },
+  "map_vs_odom_dev_m": {
+    "mean": 0.059,
+    "max": 0.098,
+    "rms": 0.064
+  },
+  "odom_reach_0p15m_at_sim_time": 105.01,
+  "odom_start_time": 84.91
+}

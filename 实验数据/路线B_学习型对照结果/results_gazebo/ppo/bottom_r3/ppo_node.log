@@ -1,0 +1,5 @@
+[INFO] [1791796416.589821851] [ppo_nav]: policy loaded: field  vmax=0.8 wmax=1.8 range=5.0  goal(odom)=[ 3.5 -2. ]
+[INFO] [1791796418.509261601] [ppo_nav]: PPO 控制循环开始
+[INFO] [1791796431.709360504] [ppo_nav]: 结束：success  步数=133  终点距离=0.272 m
+[WARN] [1791796432.436268557] [ppo_nav]: spin 退出：failed to initialize wait set: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/wait.c:130
+Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389

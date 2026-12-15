@@ -1,0 +1,18 @@
+diff --git a/rmoss_gz_base/src/odometry_publisher.cpp b/rmoss_gz_base/src/odometry_publisher.cpp
+index a5e6ab6..1e93b11 100644
+--- a/rmoss_gz_base/src/odometry_publisher.cpp
++++ b/rmoss_gz_base/src/odometry_publisher.cpp
+@@ -39,6 +39,13 @@ OdometryPublisher::OdometryPublisher(
+   node_->get_parameter(param_ns + "child_frame_id", child_frame_id_);
+   node_->get_parameter(param_ns + "publish_tf", publish_tf_);
+   node_->get_parameter(param_ns + "use_footprint", use_footprint_);
++  // sensor callback
++  odometry_sensor_->add_callback(
++    [this](const nav_msgs::msg::Odometry & data, const rclcpp::Time & stamp) {
++      std::lock_guard<std::mutex> lock(msg_mut_);
++      sensor_msg_ = data;
++      sensor_msg_.header.stamp = stamp;
++    });
+   // create ros pub and timer
+   std::string odom_topic = "robot_base/odom";
+   odom_pub_ = node_->create_publisher<nav_msgs::msg::Odometry>(odom_topic, 10);

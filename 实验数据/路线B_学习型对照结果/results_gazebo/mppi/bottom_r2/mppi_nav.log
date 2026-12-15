@@ -1,0 +1,206 @@
+[INFO] [launch]: All log files can be found below /home/ubuntu22/.ros/log/2026-10-14-15-41-26-362381-ubuntu22-14380
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [static_transform_publisher-1]: process started with pid [14384]
+[INFO] [map_server-2]: process started with pid [14386]
+[INFO] [amcl-3]: process started with pid [14388]
+[INFO] [controller_server-4]: process started with pid [14390]
+[INFO] [planner_server-5]: process started with pid [14392]
+[INFO] [behavior_server-6]: process started with pid [14394]
+[INFO] [bt_navigator-7]: process started with pid [14396]
+[INFO] [lifecycle_manager-8]: process started with pid [14398]
+[lifecycle_manager-8] [INFO] [1791963686.754222459] [lifecycle_manager_navigation]: Creating
+[static_transform_publisher-1] [INFO] [1791963686.755277500] [base_link_to_laser]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.155000', '0.000000', '0.100000')
+[static_transform_publisher-1] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-1] from 'base_link' to 'red_standard_robot1/front_rplidar_a2/front_rplidar_a2'
+[amcl-3] [INFO] [1791963686.755840046] [amcl]: 
+[amcl-3] 	amcl lifecycle node launched. 
+[amcl-3] 	Waiting on external lifecycle transitions to activate
+[amcl-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-3] [INFO] [1791963686.756270747] [amcl]: Creating
+[lifecycle_manager-8] [INFO] [1791963686.756276409] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[planner_server-5] [INFO] [1791963686.757209727] [planner_server]: 
+[planner_server-5] 	planner_server lifecycle node launched. 
+[planner_server-5] 	Waiting on external lifecycle transitions to activate
+[planner_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-5] [INFO] [1791963686.758554319] [planner_server]: Creating
+[behavior_server-6] [INFO] [1791963686.759015212] [behavior_server]: 
+[behavior_server-6] 	behavior_server lifecycle node launched. 
+[behavior_server-6] 	Waiting on external lifecycle transitions to activate
+[behavior_server-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-7] [INFO] [1791963686.760380926] [bt_navigator]: 
+[bt_navigator-7] 	bt_navigator lifecycle node launched. 
+[bt_navigator-7] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-7] [INFO] [1791963686.760446448] [bt_navigator]: Creating
+[controller_server-4] [INFO] [1791963686.760438448] [controller_server]: 
+[controller_server-4] 	controller_server lifecycle node launched. 
+[controller_server-4] 	Waiting on external lifecycle transitions to activate
+[controller_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-2] [INFO] [1791963686.761046162] [map_server]: 
+[map_server-2] 	map_server lifecycle node launched. 
+[map_server-2] 	Waiting on external lifecycle transitions to activate
+[map_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-2] [INFO] [1791963686.761150015] [map_server]: Creating
+[controller_server-4] [INFO] [1791963686.763498139] [controller_server]: Creating controller server
+[planner_server-5] [INFO] [1791963686.764639381] [global_costmap.global_costmap]: 
+[planner_server-5] 	global_costmap lifecycle node launched. 
+[planner_server-5] 	Waiting on external lifecycle transitions to activate
+[planner_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-5] [INFO] [1791963686.764932407] [global_costmap.global_costmap]: Creating Costmap
+[controller_server-4] [INFO] [1791963686.770171405] [local_costmap.local_costmap]: 
+[controller_server-4] 	local_costmap lifecycle node launched. 
+[controller_server-4] 	Waiting on external lifecycle transitions to activate
+[controller_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-4] [INFO] [1791963686.770448035] [local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-8] [INFO] [1791963687.761522988] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-8] [INFO] [1791963687.761624868] [lifecycle_manager_navigation]: [34m[1mConfiguring map_server[0m[0m
+[map_server-2] [INFO] [1791963687.762186759] [map_server]: Configuring
+[map_server-2] [INFO] [1791963687.762326769] [map_io]: Loading yaml file: /home/ubuntu22/rm_nav_ws/install/rmua19_nav/share/rmua19_nav/maps/rmua19_field.yaml
+[map_server-2] [INFO] [1791963687.762851997] [map_io]: resolution: 0.05
+[map_server-2] [INFO] [1791963687.762872883] [map_io]: origin[0]: -4.6
+[map_server-2] [INFO] [1791963687.762885082] [map_io]: origin[1]: -3.1
+[map_server-2] [INFO] [1791963687.762895993] [map_io]: origin[2]: 0
+[map_server-2] [INFO] [1791963687.762907004] [map_io]: free_thresh: 0.196
+[map_server-2] [INFO] [1791963687.762918380] [map_io]: occupied_thresh: 0.65
+[map_server-2] [INFO] [1791963687.762929833] [map_io]: mode: trinary
+[map_server-2] [INFO] [1791963687.762941351] [map_io]: negate: 0
+[map_server-2] [INFO] [1791963687.763261676] [map_io]: Loading image_file: /home/ubuntu22/rm_nav_ws/install/rmua19_nav/share/rmua19_nav/maps/rmua19_field.pgm
+[map_server-2] [INFO] [1791963687.766857374] [map_io]: Read map /home/ubuntu22/rm_nav_ws/install/rmua19_nav/share/rmua19_nav/maps/rmua19_field.pgm: 184 X 124 map @ 0.05 m/cell
+[lifecycle_manager-8] [INFO] [1791963687.771178405] [lifecycle_manager_navigation]: [34m[1mConfiguring amcl[0m[0m
+[amcl-3] [INFO] [1791963687.771404774] [amcl]: Configuring
+[amcl-3] [INFO] [1791963687.771511366] [amcl]: initTransforms
+[amcl-3] [INFO] [1791963687.779157563] [amcl]: initPubSub
+[amcl-3] [INFO] [1791963687.781633218] [amcl]: Subscribed to map topic.
+[lifecycle_manager-8] [INFO] [1791963687.783015904] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-4] [INFO] [1791963687.783147697] [controller_server]: Configuring controller interface
+[controller_server-4] [INFO] [1791963687.783239245] [controller_server]: getting goal checker plugins..
+[controller_server-4] [INFO] [1791963687.783276294] [controller_server]: Controller frequency set to 20.0000Hz
+[controller_server-4] [INFO] [1791963687.783295501] [local_costmap.local_costmap]: Configuring
+[controller_server-4] [INFO] [1791963687.785491899] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-4] [INFO] [1791963687.787233449] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-4] [INFO] [1791963687.788671206] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-4] [INFO] [1791963687.788688379] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-4] [INFO] [1791963687.789031008] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-4] [INFO] [1791963687.793826793] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-4] [INFO] [1791963687.794238571] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-4] [INFO] [1791963687.794369238] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[controller_server-4] [INFO] [1791963687.795555392] [controller_server]: Created controller : FollowPath of type nav2_mppi_controller::MPPIController
+[controller_server-4] [INFO] [1791963687.796136103] [controller_server]: Controller period is equal to model dt. Control sequence shifting is ON
+[controller_server-4] [INFO] [1791963687.796831412] [controller_server]: ConstraintCritic instantiated with 1 power and 4.000000 weight.
+[controller_server-4] [INFO] [1791963687.796845851] [controller_server]: Critic loaded : mppi::critics::ConstraintCritic
+[controller_server-4] [INFO] [1791963687.797037778] [controller_server]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on circular cost.
+[controller_server-4] [INFO] [1791963687.797047143] [controller_server]: Critic loaded : mppi::critics::CostCritic
+[controller_server-4] [INFO] [1791963687.797130814] [controller_server]: GoalCritic instantiated with 1 power and 5.000000 weight.
+[controller_server-4] [INFO] [1791963687.797139997] [controller_server]: Critic loaded : mppi::critics::GoalCritic
+[controller_server-4] [INFO] [1791963687.797241268] [controller_server]: GoalAngleCritic instantiated with 1 power, 3.000000 weight, and 0.500000 angular threshold.
+[controller_server-4] [INFO] [1791963687.797248637] [controller_server]: Critic loaded : mppi::critics::GoalAngleCritic
+[controller_server-4] [INFO] [1791963687.797447135] [controller_server]: ReferenceTrajectoryCritic instantiated with 1 power and 14.000000 weight
+[controller_server-4] [INFO] [1791963687.797454518] [controller_server]: Critic loaded : mppi::critics::PathAlignCritic
+[controller_server-4] [INFO] [1791963687.797594697] [controller_server]: Critic loaded : mppi::critics::PathFollowCritic
+[controller_server-4] [INFO] [1791963687.797774324] [controller_server]: PathAngleCritic instantiated with 1 power and 2.000000 weight. Reversing allowed.
+[controller_server-4] [INFO] [1791963687.797781659] [controller_server]: Critic loaded : mppi::critics::PathAngleCritic
+[controller_server-4] [INFO] [1791963687.797887512] [controller_server]: PreferForwardCritic instantiated with 1 power and 5.000000 weight.
+[controller_server-4] [INFO] [1791963687.797896745] [controller_server]: Critic loaded : mppi::critics::PreferForwardCritic
+[controller_server-4] [INFO] [1791963687.804862525] [controller_server]: Optimizer reset
+[controller_server-4] [INFO] [1791963687.806195739] [MPPIController]: Configured MPPI Controller: FollowPath
+[controller_server-4] [INFO] [1791963687.806211896] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-8] [INFO] [1791963687.808584121] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-5] [INFO] [1791963687.808702830] [planner_server]: Configuring
+[planner_server-5] [INFO] [1791963687.808733046] [global_costmap.global_costmap]: Configuring
+[planner_server-5] [INFO] [1791963687.811075216] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-5] [INFO] [1791963687.812696437] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-5] [INFO] [1791963687.813239761] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-5] [INFO] [1791963687.813251029] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-5] [INFO] [1791963687.813422478] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-5] [INFO] [1791963687.814691367] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-5] [INFO] [1791963687.814707365] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-5] [INFO] [1791963687.814971805] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-5] [INFO] [1791963687.818864673] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[planner_server-5] [INFO] [1791963687.818882364] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-5] [INFO] [1791963687.819092145] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-8] [INFO] [1791963687.822218866] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-6] [INFO] [1791963687.822365136] [behavior_server]: Configuring
+[behavior_server-6] [INFO] [1791963687.828155422] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[behavior_server-6] [INFO] [1791963687.828612193] [behavior_server]: Configuring spin
+[behavior_server-6] [INFO] [1791963687.830468959] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[behavior_server-6] [INFO] [1791963687.830899762] [behavior_server]: Configuring backup
+[behavior_server-6] [INFO] [1791963687.832197560] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[behavior_server-6] [INFO] [1791963687.832584125] [behavior_server]: Configuring drive_on_heading
+[behavior_server-6] [INFO] [1791963687.833983085] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+[behavior_server-6] [INFO] [1791963687.835157667] [behavior_server]: Configuring assisted_teleop
+[behavior_server-6] [INFO] [1791963687.836968677] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[behavior_server-6] [INFO] [1791963687.837320534] [behavior_server]: Configuring wait
+[lifecycle_manager-8] [INFO] [1791963687.838709657] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-7] [INFO] [1791963687.838822694] [bt_navigator]: Configuring
+[lifecycle_manager-8] [INFO] [1791963687.864044579] [lifecycle_manager_navigation]: [34m[1mActivating map_server[0m[0m
+[map_server-2] [INFO] [1791963687.864112572] [map_server]: Activating
+[map_server-2] [INFO] [1791963687.864203602] [map_server]: Creating bond (map_server) to lifecycle manager.
+[amcl-3] [INFO] [1791963687.864265183] [amcl]: Received a 184 X 124 map @ 0.050 m/pix
+[planner_server-5] [INFO] [1791963687.864313320] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 184 X 124 at 0.050000 m/pix
+[lifecycle_manager-8] [INFO] [1791963687.966042203] [lifecycle_manager_navigation]: Server map_server connected with bond.
+[lifecycle_manager-8] [INFO] [1791963687.966110066] [lifecycle_manager_navigation]: [34m[1mActivating amcl[0m[0m
+[amcl-3] [INFO] [1791963687.966416004] [amcl]: Activating
+[amcl-3] [INFO] [1791963687.966489173] [amcl]: initialPoseReceived
+[amcl-3] [INFO] [1791963687.966635144] [amcl]: Setting pose (10.375000): -3.500 -2.000 0.000
+[amcl-3] [INFO] [1791963687.968062173] [amcl]: Creating bond (amcl) to lifecycle manager.
+[amcl-3] [INFO] [1791963688.004236215] [amcl]: createLaserObject
+[lifecycle_manager-8] [INFO] [1791963688.072801802] [lifecycle_manager_navigation]: Server amcl connected with bond.
+[lifecycle_manager-8] [INFO] [1791963688.072875881] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-4] [INFO] [1791963688.073223643] [controller_server]: Activating
+[controller_server-4] [INFO] [1791963688.073355347] [local_costmap.local_costmap]: Activating
+[controller_server-4] [INFO] [1791963688.073386322] [local_costmap.local_costmap]: Checking transform
+[controller_server-4] [INFO] [1791963688.073611615] [local_costmap.local_costmap]: start
+[controller_server-4] [WARN] [1791963688.274665700] [controller_server]: Parameter controller_server.verbose not found
+[controller_server-4] [INFO] [1791963688.282016407] [controller_server]: Optimizer reset
+[controller_server-4] [INFO] [1791963688.282166066] [MPPIController]: Activated MPPI Controller: FollowPath
+[controller_server-4] [INFO] [1791963688.282187247] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1791963688.384929541] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-8] [INFO] [1791963688.385035388] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-5] [INFO] [1791963688.385359793] [planner_server]: Activating
+[planner_server-5] [INFO] [1791963688.385458855] [global_costmap.global_costmap]: Activating
+[planner_server-5] [INFO] [1791963688.385490300] [global_costmap.global_costmap]: Checking transform
+[planner_server-5] [INFO] [1791963688.385611306] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 10.779000 but the earliest data is at time 11.400000, when looking up transform from frame [base_link] to frame [map]
+[amcl-3] [INFO] [1791963688.800923663] [amcl]: Message Filter dropping message: frame 'red_standard_robot1/front_rplidar_a2/front_rplidar_a2' at time 10.200 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-5] [INFO] [1791963688.885620840] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 11.279000 but the earliest data is at time 11.400000, when looking up transform from frame [base_link] to frame [map]
+[planner_server-5] [INFO] [1791963689.385733528] [global_costmap.global_costmap]: start
+[planner_server-5] [INFO] [1791963690.436678164] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-5] [INFO] [1791963690.437610262] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1791963690.541141836] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-8] [INFO] [1791963690.541197794] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-6] [INFO] [1791963690.541495066] [behavior_server]: Activating
+[behavior_server-6] [INFO] [1791963690.541529523] [behavior_server]: Activating spin
+[behavior_server-6] [INFO] [1791963690.541542213] [behavior_server]: Activating backup
+[behavior_server-6] [INFO] [1791963690.541550800] [behavior_server]: Activating drive_on_heading
+[behavior_server-6] [INFO] [1791963690.541559329] [behavior_server]: Activating assisted_teleop
+[behavior_server-6] [INFO] [1791963690.541567734] [behavior_server]: Activating wait
+[behavior_server-6] [INFO] [1791963690.541579564] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1791963690.644796149] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-8] [INFO] [1791963690.644864447] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-7] [INFO] [1791963690.645178986] [bt_navigator]: Activating
+[bt_navigator-7] [INFO] [1791963690.686811792] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1791963690.788750714] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-8] [INFO] [1791963690.788803555] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-8] [INFO] [1791963690.788826594] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[bt_navigator-7] [INFO] [1791963701.973218439] [bt_navigator]: Begin navigating from current location (-3.50, -2.00) to (3.50, -2.00)
+[controller_server-4] [INFO] [1791963701.993934762] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-4] [WARN] [1791963701.993992146] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[controller_server-4] [INFO] [1791963702.000754142] [controller_server]: Optimizer reset
+[controller_server-4] [INFO] [1791963703.044182175] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1791963704.094169512] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1791963705.094153265] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1791963706.144216509] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1791963707.144150418] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1791963708.194149470] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1791963709.244166349] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1791963710.244146445] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1791963711.294145021] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1791963712.294159600] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1791963713.344155515] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1791963714.394143660] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1791963715.394154226] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1791963716.444143968] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1791963717.444152324] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1791963718.494157653] [controller_server]: Passing new path to controller.
+[controller_server-4] [INFO] [1791963719.203450412] [controller_server]: Reached the goal!
+[bt_navigator-7] [INFO] [1791963719.243419794] [bt_navigator]: Goal succeeded

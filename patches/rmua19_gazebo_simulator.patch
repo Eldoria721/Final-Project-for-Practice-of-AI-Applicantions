@@ -1,0 +1,53 @@
+diff --git a/config/base_params.yaml b/config/base_params.yaml
+index 321d118..ea97c3a 100644
+--- a/config/base_params.yaml
++++ b/config/base_params.yaml
+@@ -1,6 +1,8 @@
+ /**:
+   ros__parameters:
+     world_name: "default"
++    use_odometry: true
++    use_sim_time: true
+     chassis_controller:
+       follow_yaw: true
+       follow_yaw_pid:
+diff --git a/launch/simple_competition_1v1.launch.py b/launch/simple_competition_1v1.launch.py
+index af15d37..856e4c7 100644
+--- a/launch/simple_competition_1v1.launch.py
++++ b/launch/simple_competition_1v1.launch.py
+@@ -65,11 +65,17 @@ def generate_launch_description():
+         robot_base = Node(
+             package='rmoss_gz_base',
+             executable='rmua19_robot_base',
+-            namespace=robot_name,
++            namespace=robot_name,              
+             parameters=[
+                 robot_config,
+                 {'robot_name': robot_name},
+-            ],
++                {
++                     'odometry_publisher.frame_id': 'red_odom'
++                } if robot_name == 'red_standard_robot1' else {},
++                {
++                     'odometry_publisher.child_frame_id': 'red_base_link'
++                } if robot_name == 'red_standard_robot1' else {},
++             ],                
+             output='screen')
+         robot_ign_bridge = Node(
+             package='ros_gz_bridge',
+@@ -85,6 +91,7 @@ def generate_launch_description():
+             ],
+             output='screen'
+         )
++
+         ld.add_action(robot_base)
+         ld.add_action(robot_ign_bridge)
+     # referee system
+@@ -93,6 +100,7 @@ def generate_launch_description():
+         executable='parameter_bridge',
+         namespace='referee_system',
+         arguments=[
++            '/clock@rosgraph_msgs/msg/Clock[ignition.msgs.Clock',
+             '/referee_system/attack_info@std_msgs/msg/String[ignition.msgs.StringMsg',
+             '/referee_system/shoot_info@std_msgs/msg/String[ignition.msgs.StringMsg',
+         ],

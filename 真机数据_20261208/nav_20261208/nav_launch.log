@@ -1,0 +1,642 @@
+[INFO] [launch]: All log files can be found below /home/ubuntu/.ros/log/2026-12-08-12-20-33-905977-jetauto-58
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [apply_calib-1]: process started with pid [357]
+[INFO] [complementary_filter_node-2]: process started with pid [359]
+[INFO] [joint_state_publisher-3]: process started with pid [361]
+[INFO] [robot_state_publisher-4]: process started with pid [363]
+[INFO] [ros_robot_controller-5]: process started with pid [365]
+[INFO] [odom_publisher-6]: process started with pid [367]
+[INFO] [ekf_node-7]: process started with pid [369]
+[INFO] [servo_controller-8]: process started with pid [371]
+[INFO] [component_container-9]: process started with pid [373]
+[INFO] [sllidar_node-10]: process started with pid [375]
+[INFO] [scan_to_scan_filter_chain-11]: process started with pid [377]
+[INFO] [joystick_control-12]: process started with pid [379]
+[INFO] [init_pose-13]: process started with pid [385]
+[component_container-9] [0m[INFO] [1796732438.484684806] [depth_cam.camera_container]: Load Library: /home/ubuntu/third_party_ros2/orbbec_ws/install/orbbec_camera/lib/liborbbec_camera.so[0m
+[complementary_filter_node-2] [0m[INFO] [1796732438.642360908] [imu_filter]: Starting ComplementaryFilterROS[0m
+[sllidar_node-10] [0m[INFO] [1796732438.689388547] [sllidar_node]: SLLidar running on ROS2 package SLLidar.ROS2 SDK Version:1.0.1, SLLIDAR SDK Version:2.1.0[0m
+[robot_state_publisher-4] [0m[INFO] [1796732438.710433313] [robot_state_publisher]: got segment back_shell_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796732438.710693554] [robot_state_publisher]: got segment base_footprint[0m
+[robot_state_publisher-4] [0m[INFO] [1796732438.710741258] [robot_state_publisher]: got segment base_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796732438.710770787] [robot_state_publisher]: got segment depth_cam_frame[0m
+[robot_state_publisher-4] [0m[INFO] [1796732438.710798493] [robot_state_publisher]: got segment depth_cam_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796732438.710824481] [robot_state_publisher]: got segment imu_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796732438.710850885] [robot_state_publisher]: got segment lidar_frame[0m
+[robot_state_publisher-4] [0m[INFO] [1796732438.710876456] [robot_state_publisher]: got segment lidar_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796732438.710901037] [robot_state_publisher]: got segment lidar_sim_frame[0m
+[robot_state_publisher-4] [0m[INFO] [1796732438.710925150] [robot_state_publisher]: got segment mic_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796732438.710949315] [robot_state_publisher]: got segment screen_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796732438.710973428] [robot_state_publisher]: got segment speaker_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796732438.710998217] [robot_state_publisher]: got segment wheel_left_back_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796732438.711024205] [robot_state_publisher]: got segment wheel_left_front_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796732438.711051546] [robot_state_publisher]: got segment wheel_right_back_link[0m
+[robot_state_publisher-4] [0m[INFO] [1796732438.711077013] [robot_state_publisher]: got segment wheel_right_front_link[0m
+[sllidar_node-10] [0m[INFO] [1796732438.724866772] [sllidar_node]: SLLidar S/N: 539BFA92C3E49EC6A5EB9AF3C5465566[0m
+[sllidar_node-10] [0m[INFO] [1796732438.724978014] [sllidar_node]: Firmware Ver: 1.29[0m
+[sllidar_node-10] [0m[INFO] [1796732438.725017125] [sllidar_node]: Hardware Rev: 7[0m
+[sllidar_node-10] [0m[INFO] [1796732438.727811178] [sllidar_node]: SLLidar health status : 0[0m
+[sllidar_node-10] [0m[INFO] [1796732438.727906588] [sllidar_node]: SLLidar health status : OK.[0m
+[sllidar_node-10] [0m[INFO] [1796732439.016211569] [sllidar_node]: current scan mode: Sensitivity, sample rate: 8 Khz, max_distance: 12.0 m, scan frequency:10.0 Hz, [0m
+[component_container-9] [0m[INFO] [1796732441.649823538] [depth_cam.camera_container]: Found class: rclcpp_components::NodeFactoryTemplate<orbbec_camera::OBCameraNodeDriver>[0m
+[component_container-9] [0m[INFO] [1796732441.649935613] [depth_cam.camera_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<orbbec_camera::OBCameraNodeDriver>[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/depth_cam/depth_cam' in container '/depth_cam/camera_container'
+[component_container-9] [0m[INFO] [1796732441.719742269] [depth_cam.depth_cam]: queryDevice :No Device found, using usb event to trigger  OBCameraNodeDriver::onDeviceConnected[0m
+[joint_state_publisher-3] [0m[INFO] [1796732442.666170873] [joint_state_publisher]: Waiting for robot_description to be published on the robot_description topic...[0m
+[apply_calib-1] [0m[INFO] [1796732444.770396708] [imu_calib]: Calibrating gyros; do not move the IMU[0m
+[odom_publisher-6] [0m[INFO] [1796732445.052937101] [odom_publisher]: [1;32m1.000000 1.040000[0m[0m
+[odom_publisher-6] [0m[INFO] [1796732445.139705949] [odom_publisher]: [1;32mstart[0m[0m
+[ros_robot_controller-5] [0m[INFO] [1796732445.208907739] [ros_robot_controller]: [1;32mstart[0m[0m
+[servo_controller-8] [0m[INFO] [1796732445.369392218] [servo_manager]: [1;32mstart[0m[0m
+[joystick_control-12] [0m[INFO] [1796732445.842090456] [joystick_control]: [1;32m0.2[0m[0m
+[servo_controller-8] [0m[INFO] [1796732445.964723482] [controller_manager]: [1;32mstart[0m[0m
+[joystick_control-12] [0m[INFO] [1796732446.019551759] [joystick_control]: [1;32mstart[0m[0m
+[apply_calib-1] [0m[INFO] [1796732446.115767183] [imu_calib]: Gyro calibration complete! (bias = [-0.199, 0.202, -0.002])[0m
+[init_pose-13] [0m[INFO] [1796732447.205184303] [init_pose]: [1;32mstart[0m[0m
+[INFO] [component_container_isolated-14]: process started with pid [532]
+[component_container_isolated-14] [0m[INFO] [1796732449.953442440] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.050689075] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.050807298] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.094364517] [controller_server]: 
+[component_container_isolated-14] 	controller_server lifecycle node launched. 
+[component_container_isolated-14] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-14] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.194286028] [controller_server]: Creating controller server[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.217911786] [local_costmap.local_costmap]: 
+[component_container_isolated-14] 	local_costmap lifecycle node launched. 
+[component_container_isolated-14] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-14] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.231658397] [local_costmap.local_costmap]: Creating Costmap[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/controller_server' in container '/nav2_container'
+[component_container_isolated-14] [0m[INFO] [1796732450.236812933] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.342247245] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.342353438] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.342388852] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.342417341] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.372745110] [map_server]: 
+[component_container_isolated-14] 	map_server lifecycle node launched. 
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/map_server' in container '/nav2_container'
+[component_container_isolated-14] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-14] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.372881405] [map_server]: Creating[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.382986218] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.407101951] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.407212883] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.448816865] [smoother_server]: 
+[component_container_isolated-14] 	smoother_server lifecycle node launched. 
+[component_container_isolated-14] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-14] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.471119875] [smoother_server]: Creating smoother server[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/smoother_server' in container '/nav2_container'
+[component_container_isolated-14] [0m[INFO] [1796732450.475235817] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.506043511] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.506155068] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.542016834] [amcl]: 
+[component_container_isolated-14] 	amcl lifecycle node launched. 
+[component_container_isolated-14] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-14] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.553415176] [amcl]: Creating[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/amcl' in container '/nav2_container'
+[component_container_isolated-14] [0m[INFO] [1796732450.566521350] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.577255246] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.577359459] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.612374028] [planner_server]: 
+[component_container_isolated-14] 	planner_server lifecycle node launched. 
+[component_container_isolated-14] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-14] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.635201335] [planner_server]: Creating[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.671656457] [global_costmap.global_costmap]: 
+[component_container_isolated-14] 	global_costmap lifecycle node launched. 
+[component_container_isolated-14] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-14] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.676891042] [global_costmap.global_costmap]: Creating Costmap[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planner_server' in container '/nav2_container'
+[component_container_isolated-14] [0m[INFO] [1796732450.690871287] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.699418677] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.699523255] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.732050707] [lifecycle_manager_localization]: Creating[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_localization' in container '/nav2_container'
+[component_container_isolated-14] [0m[INFO] [1796732450.750947740] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.754034671] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.814444076] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.814549331] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.833927851] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.835791040] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732450.838845212] [map_server]: Configuring[0m
+[component_container_isolated-14] [INFO] [map_io]: Loading yaml file: /home/ubuntu/ros2_ws/src/slam/maps/lab_1208.yaml
+[component_container_isolated-14] [DEBUG] [map_io]: resolution: 0.05
+[component_container_isolated-14] [DEBUG] [map_io]: origin[0]: -2.72
+[component_container_isolated-14] [DEBUG] [map_io]: origin[1]: -7.13
+[component_container_isolated-14] [DEBUG] [map_io]: origin[2]: 0
+[component_container_isolated-14] [DEBUG] [map_io]: free_thresh: 0.25
+[component_container_isolated-14] [DEBUG] [map_io]: occupied_thresh: 0.65
+[component_container_isolated-14] [DEBUG] [map_io]: mode: trinary
+[component_container_isolated-14] [DEBUG] [map_io]: negate: 0
+[component_container_isolated-14] [INFO] [map_io]: Loading image_file: /home/ubuntu/ros2_ws/src/slam/maps/lab_1208.pgm
+[component_container_isolated-14] [DEBUG] [map_io]: Read map /home/ubuntu/ros2_ws/src/slam/maps/lab_1208.pgm: 254 X 195 map @ 0.05 m/cell
+[component_container_isolated-14] [0m[INFO] [1796732451.550305057] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.550811491] [amcl]: Configuring[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.551099186] [amcl]: initTransforms[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.563119815] [behavior_server]: 
+[component_container_isolated-14] 	behavior_server lifecycle node launched. 
+[component_container_isolated-14] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-14] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/behavior_server' in container '/nav2_container'
+[component_container_isolated-14] [0m[INFO] [1796732451.623573305] [amcl]: initPubSub[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.624511437] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.652890041] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.653066699] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.684963053] [amcl]: Subscribed to map topic.[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.735446442] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.738135690] [map_server]: Activating[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.738690663] [map_server]: Creating bond (map_server) to lifecycle manager.[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.745132025] [amcl]: Received a 254 X 195 map @ 0.050 m/pix[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.773568907] [bt_navigator]: 
+[component_container_isolated-14] 	bt_navigator lifecycle node launched. 
+[component_container_isolated-14] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-14] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.774135495] [bt_navigator]: Creating[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/bt_navigator' in container '/nav2_container'
+[component_container_isolated-14] [0m[INFO] [1796732451.798729173] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.809312318] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.811355919] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.887509811] [waypoint_follower]: 
+[component_container_isolated-14] 	waypoint_follower lifecycle node launched. 
+[component_container_isolated-14] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-14] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.898984059] [waypoint_follower]: Creating[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.901996885] [lifecycle_manager_localization]: Server map_server connected with bond.[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.902099224] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.902589097] [amcl]: Activating[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.902686696] [amcl]: initialPoseReceived[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/waypoint_follower' in container '/nav2_container'
+[component_container_isolated-14] [0m[INFO] [1796732451.902941580] [amcl]: Setting pose (1796732451.902940): 0.000 0.000 0.000[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.905554373] [amcl]: Creating bond (amcl) to lifecycle manager.[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.932072648] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.932769594] [amcl]: createLaserObject[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.944298371] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>[0m
+[component_container_isolated-14] [0m[INFO] [1796732451.944471540] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>[0m
+[component_container_isolated-14] [0m[INFO] [1796732452.021083881] [lifecycle_manager_localization]: Server amcl connected with bond.[0m
+[component_container_isolated-14] [0m[INFO] [1796732452.323651015] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732452.323709085] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732452.735396905] [amcl]: Message Filter dropping message: frame 'lidar_frame' at time 1796732451.556 for reason 'the timestamp on the message is earlier than all the data in the transform cache'[0m
+[component_container_isolated-14] [0m[INFO] [1796732452.759246398] [velocity_smoother]: 
+[component_container_isolated-14] 	velocity_smoother lifecycle node launched. 
+[component_container_isolated-14] 	Waiting on external lifecycle transitions to activate
+[component_container_isolated-14] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/velocity_smoother' in container '/nav2_container'
+[component_container_isolated-14] [0m[INFO] [1796732452.769802691] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>[0m
+[component_container_isolated-14] [0m[INFO] [1796732452.769907686] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>[0m
+[component_container_isolated-14] [0m[INFO] [1796732452.844420718] [lifecycle_manager_navigation]: Creating[0m
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_navigation' in container '/nav2_container'
+[component_container_isolated-14] [0m[INFO] [1796732452.866175202] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732452.978894578] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732452.979036290] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732452.985301423] [controller_server]: Configuring controller interface[0m
+[component_container_isolated-14] [0m[INFO] [1796732452.986323981] [controller_server]: getting goal checker plugins..[0m
+[component_container_isolated-14] [0m[INFO] [1796732452.986839895] [controller_server]: Controller frequency set to 10.0000Hz[0m
+[component_container_isolated-14] [0m[INFO] [1796732452.986987232] [local_costmap.local_costmap]: Configuring[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.022420195] [local_costmap.local_costmap]: Using plugin "voxel_layer"[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.071177984] [local_costmap.local_costmap]: Subscribed to Topics: scan[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.126938179] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.127040675] [local_costmap.local_costmap]: Using plugin "inflation_layer"[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.137848072] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.198290773] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.208475437] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.212607394] [controller_server]: Controller Server has general_goal_checker  goal checkers available.[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.250455654] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.265426987] [controller_server]: Setting transform_tolerance to 0.200000[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.447165436] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.456052031] [controller_server]: Critic plugin initialized[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.458565568] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.466271798] [controller_server]: Critic plugin initialized[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.467835845] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.472499862] [controller_server]: Critic plugin initialized[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.474137656] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.479519038] [controller_server]: Critic plugin initialized[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.481170894] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.486829451] [controller_server]: Critic plugin initialized[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.488744056] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.492302131] [controller_server]: Critic plugin initialized[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.494870302] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.499647179] [controller_server]: Critic plugin initialized[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.499751862] [controller_server]: Controller Server has FollowPath  controllers available.[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.541979777] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.542677611] [smoother_server]: Configuring smoother server[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.603560970] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.612749687] [smoother_server]: Smoother Server has simple_smoother  smoothers available.[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.653099142] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.653596464] [planner_server]: Configuring[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.653790049] [global_costmap.global_costmap]: Configuring[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.690716631] [global_costmap.global_costmap]: Using plugin "static_layer"[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.702797567] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.707713709] [global_costmap.global_costmap]: Initialized plugin "static_layer"[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.707820892] [global_costmap.global_costmap]: Using plugin "obstacle_layer"[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.723585315] [global_costmap.global_costmap]: Subscribed to Topics: scan[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.763133971] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.763253861] [global_costmap.global_costmap]: Using plugin "inflation_layer"[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.773991939] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.814723408] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 254 X 195 at 0.050000 m/pix[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.818909113] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.819356437] [planner_server]: Configuring plugin GridBased of type NavfnPlanner[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.829341839] [planner_server]: Planner Server has GridBased  planners available.[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.898948675] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.899485787] [behavior_server]: Configuring[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.942726523] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin[0m
+[component_container_isolated-14] [0m[INFO] [1796732453.953862031] [behavior_server]: Configuring spin[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.005032216] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.014466306] [behavior_server]: Configuring backup[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.051199273] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.060268743] [behavior_server]: Configuring drive_on_heading[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.092861463] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.110021955] [behavior_server]: Configuring assisted_teleop[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.153188667] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.162833739] [behavior_server]: Configuring wait[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.194662897] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.195175896] [bt_navigator]: Configuring[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.854059080] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.860417985] [waypoint_follower]: Configuring[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.947438933] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.953448737] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.954241726] [velocity_smoother]: Configuring velocity smoother[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.982491708] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.983112933] [controller_server]: Activating[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.983786186] [local_costmap.local_costmap]: Activating[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.983882380] [local_costmap.local_costmap]: Checking transform[0m
+[component_container_isolated-14] [0m[INFO] [1796732454.984093153] [local_costmap.local_costmap]: start[0m
+[component_container_isolated-14] [0m[INFO] [1796732455.190814908] [controller_server]: Creating bond (controller_server) to lifecycle manager.[0m
+[component_container_isolated-14] [0m[INFO] [1796732455.305505884] [lifecycle_manager_navigation]: Server controller_server connected with bond.[0m
+[component_container_isolated-14] [0m[INFO] [1796732455.307803607] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732455.310195700] [smoother_server]: Activating[0m
+[component_container_isolated-14] [0m[INFO] [1796732455.310333924] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.[0m
+[component_container_isolated-14] [0m[INFO] [1796732455.428568824] [lifecycle_manager_navigation]: Server smoother_server connected with bond.[0m
+[component_container_isolated-14] [0m[INFO] [1796732455.428675226] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732455.429360355] [planner_server]: Activating[0m
+[component_container_isolated-14] [0m[INFO] [1796732455.429543056] [global_costmap.global_costmap]: Activating[0m
+[component_container_isolated-14] [0m[INFO] [1796732455.429604877] [global_costmap.global_costmap]: Checking transform[0m
+[component_container_isolated-14] [0m[INFO] [1796732455.430220738] [global_costmap.global_costmap]: start[0m
+[component_container_isolated-14] [0m[INFO] [1796732456.440193230] [planner_server]: Activating plugin GridBased of type NavfnPlanner[0m
+[component_container_isolated-14] [0m[INFO] [1796732456.453445393] [planner_server]: Creating bond (planner_server) to lifecycle manager.[0m
+[component_container_isolated-14] [0m[INFO] [1796732456.575290340] [lifecycle_manager_navigation]: Server planner_server connected with bond.[0m
+[component_container_isolated-14] [0m[INFO] [1796732456.575405752] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732456.576522846] [behavior_server]: Activating[0m
+[component_container_isolated-14] [0m[INFO] [1796732456.576596854] [behavior_server]: Activating spin[0m
+[component_container_isolated-14] [0m[INFO] [1796732456.576673570] [behavior_server]: Activating backup[0m
+[component_container_isolated-14] [0m[INFO] [1796732456.576725234] [behavior_server]: Activating drive_on_heading[0m
+[component_container_isolated-14] [0m[INFO] [1796732456.576773930] [behavior_server]: Activating assisted_teleop[0m
+[component_container_isolated-14] [0m[INFO] [1796732456.576818043] [behavior_server]: Activating wait[0m
+[component_container_isolated-14] [0m[INFO] [1796732456.576870906] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.[0m
+[component_container_isolated-14] [0m[INFO] [1796732456.710387762] [lifecycle_manager_navigation]: Server behavior_server connected with bond.[0m
+[component_container_isolated-14] [0m[INFO] [1796732456.710490935] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732456.711113620] [bt_navigator]: Activating[0m
+[component_container_isolated-14] [0m[INFO] [1796732457.181261889] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.[0m
+[component_container_isolated-14] [0m[INFO] [1796732457.345120226] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.[0m
+[component_container_isolated-14] [0m[INFO] [1796732457.345240586] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732457.346113472] [waypoint_follower]: Activating[0m
+[component_container_isolated-14] [0m[INFO] [1796732457.346244822] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.[0m
+[component_container_isolated-14] [0m[INFO] [1796732457.475007885] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.[0m
+[component_container_isolated-14] [0m[INFO] [1796732457.475114184] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732457.476915891] [velocity_smoother]: Activating[0m
+[component_container_isolated-14] [0m[INFO] [1796732457.477074375] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.[0m
+[component_container_isolated-14] [0m[INFO] [1796732457.601442333] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.[0m
+[component_container_isolated-14] [0m[INFO] [1796732457.604267442] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m[0m
+[component_container_isolated-14] [0m[INFO] [1796732457.604320774] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m[0m
+[ekf_node-7] Failed to meet update rate! Took 0.050842908999999998632seconds. Try decreasing the rate, limiting sensor output frequency, or limiting the number of sensors.
+[ekf_node-7] Failed to meet update rate! Took 0.053982184000000002499seconds. Try decreasing the rate, limiting sensor output frequency, or limiting the number of sensors.
+[ekf_node-7] Failed to meet update rate! Took 0.063749850999999996271seconds. Try decreasing the rate, limiting sensor output frequency, or limiting the number of sensors.
+[component_container_isolated-14] [0m[INFO] [1796732849.680065285] [bt_navigator]: Begin navigating from current location (0.00, 0.00) to (1.50, 0.40)[0m
+[component_container_isolated-14] [0m[INFO] [1796732849.701456671] [controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-14] [33m[WARN] [1796732849.701629811] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.[0m
+[component_container_isolated-14] [0m[INFO] [1796732850.803224455] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796732851.735810539] [planner_server]: GridBased: failed to create plan with tolerance 0.50.[0m
+[component_container_isolated-14] [33m[WARN] [1796732851.738798819] [planner_server]: Planning algorithm GridBased failed to generate a valid path to (1.50, 0.40)[0m
+[component_container_isolated-14] [33m[WARN] [1796732851.746908116] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.[0m
+[component_container_isolated-14] [0m[INFO] [1796732851.760773381] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap[0m
+[component_container_isolated-14] [0m[INFO] [1796732851.803256284] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [31m[ERROR] [1796732851.804192251] [controller_server]: Invalid path, Path is empty.[0m
+[component_container_isolated-14] [33m[WARN] [1796732851.804412478] [controller_server]: [follow_path] [ActionServer] Aborting handle.[0m
+[component_container_isolated-14] [0m[INFO] [1796732851.830890139] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap[0m
+[component_container_isolated-14] [0m[INFO] [1796732851.832321097] [controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-14] [31m[ERROR] [1796732851.832457463] [controller_server]: Invalid path, Path is empty.[0m
+[component_container_isolated-14] [33m[WARN] [1796732851.832600808] [controller_server]: [follow_path] [ActionServer] Aborting handle.[0m
+[component_container_isolated-14] [31m[ERROR] [1796732851.881088607] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for compute_path_to_pose in node halt![0m
+[component_container_isolated-14] [0m[INFO] [1796732851.881591047] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap[0m
+[component_container_isolated-14] [0m[INFO] [1796732851.882572017] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap[0m
+[component_container_isolated-14] [33m[WARN] [1796732851.883853899] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [33m[WARN] [1796732852.444880316] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 1.4654 Hz[0m
+[component_container_isolated-14] [0m[INFO] [1796732852.464922314] [controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-14] [0m[INFO] [1796732853.565617204] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796732853.676407074] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796732854.565612166] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796732855.566249219] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796732855.615186172] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796732856.665610932] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796732857.194588797] [controller_server]: Reached the goal![0m
+[component_container_isolated-14] [0m[INFO] [1796732857.224293248] [bt_navigator]: Goal succeeded[0m
+[component_container_isolated-14] [0m[INFO] [1796733254.685364116] [amcl]: initialPoseReceived[0m
+[component_container_isolated-14] [33m[WARN] [1796733254.685578718] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1796733254.685467 but the latest data is at time 1796733254.667672, when looking up transform from frame [base_footprint] to frame [odom])[0m
+[component_container_isolated-14] [0m[INFO] [1796733254.685644453] [amcl]: Setting pose (1796733254.685642): 1.711 0.342 0.119[0m
+[ekf_node-7] Failed to meet update rate! Took 0.049893922999999999746seconds. Try decreasing the rate, limiting sensor output frequency, or limiting the number of sensors.
+[component_container_isolated-14] [0m[INFO] [1796733332.984101350] [bt_navigator]: Begin navigating from current location (1.70, 0.32) to (4.75, -1.75)[0m
+[component_container_isolated-14] [0m[INFO] [1796733333.015323805] [controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-14] [0m[INFO] [1796733334.116092040] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733335.116097865] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733335.948125175] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733336.116105618] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733337.216108733] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733337.450399318] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733338.216106954] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733339.155189408] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733339.216104445] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733340.316100321] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733341.316115470] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733342.316111919] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733343.316096649] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733344.416098619] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733345.193140990] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733345.416099600] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733346.416220487] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733347.516098436] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733348.516091760] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733349.477467871] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733349.516102846] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733350.516091378] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733350.753160642] [controller_server]: Reached the goal![0m
+[component_container_isolated-14] [0m[INFO] [1796733350.786242790] [bt_navigator]: Goal succeeded[0m
+[ekf_node-7] Failed to meet update rate! Took 0.056760196999999998346seconds. Try decreasing the rate, limiting sensor output frequency, or limiting the number of sensors.
+[component_container_isolated-14] [0m[INFO] [1796733356.714575933] [bt_navigator]: Begin navigating from current location (4.56, -1.62) to (3.75, -4.50)[0m
+[component_container_isolated-14] [0m[INFO] [1796733356.747539060] [controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-14] [33m[WARN] [1796733356.795741065] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733357.850110576] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733358.850110776] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733359.850104621] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733360.015294665] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733360.950775503] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733361.457502647] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [33m[WARN] [1796733361.474874678] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733361.950109968] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733362.950106938] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733364.050113127] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733365.050109108] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733366.050105766] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733367.150944944] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733368.150097674] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733369.150101989] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733370.150243503] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733371.252329769] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733372.250105608] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733373.250138728] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733374.350108976] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733375.205476180] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733375.350234395] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733376.350100260] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733377.350394861] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733377.810876680] [controller_server]: Reached the goal![0m
+[component_container_isolated-14] [0m[INFO] [1796733377.845591730] [bt_navigator]: Goal succeeded[0m
+[component_container_isolated-14] [0m[INFO] [1796733420.078826342] [bt_navigator]: Begin navigating from current location (3.78, -4.31) to (4.75, -1.75)[0m
+[component_container_isolated-14] [0m[INFO] [1796733420.100979467] [controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-14] [0m[INFO] [1796733421.201743534] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733422.202923941] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733423.202124644] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733424.301621882] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733425.301637396] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733426.302530277] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733426.700660945] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733427.401617376] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733428.401665809] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733429.401613296] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733430.401843672] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733431.502101914] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733432.501718174] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733432.939017977] [controller_server]: Reached the goal![0m
+[component_container_isolated-14] [0m[INFO] [1796733432.969082936] [bt_navigator]: Goal succeeded[0m
+[ekf_node-7] Failed to meet update rate! Took 0.035941303000000000833seconds. Try decreasing the rate, limiting sensor output frequency, or limiting the number of sensors.
+[component_container_isolated-14] [0m[INFO] [1796733444.823780873] [bt_navigator]: Begin navigating from current location (4.63, -1.96) to (3.75, -4.50)[0m
+[component_container_isolated-14] [0m[INFO] [1796733444.844712954] [controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-14] [33m[WARN] [1796733444.988494365] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733445.945493377] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733446.945500869] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733447.945600296] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733449.045398082] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733449.958850963] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733450.045640177] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733451.045394418] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733451.489830154] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733452.046544770] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733453.146846870] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733453.999373515] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733454.145400173] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733455.145406259] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733456.145481830] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733457.245438331] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733458.245403215] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733459.029769965] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733459.245386561] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733460.345398232] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733461.345391648] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733461.959903066] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733462.345389983] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733463.345666859] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733464.346792410] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733464.669440501] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [33m[WARN] [1796733464.682586313] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733465.445391086] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733466.445396531] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733467.446020544] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733468.445407805] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733469.546138035] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733469.652873659] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733470.545513885] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [31m[ERROR] [1796733470.646602958] [controller_server]: Failed to make progress[0m
+[component_container_isolated-14] [33m[WARN] [1796733470.646823823] [controller_server]: [follow_path] [ActionServer] Aborting handle.[0m
+[component_container_isolated-14] [0m[INFO] [1796733470.658908926] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap[0m
+[component_container_isolated-14] [0m[INFO] [1796733470.661649295] [controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-14] [0m[INFO] [1796733470.825132994] [controller_server]: Reached the goal![0m
+[component_container_isolated-14] [0m[INFO] [1796733470.858613653] [bt_navigator]: Goal succeeded[0m
+[component_container_isolated-14] [0m[INFO] [1796733482.983702671] [bt_navigator]: Begin navigating from current location (3.81, -4.28) to (4.75, -1.75)[0m
+[component_container_isolated-14] [0m[INFO] [1796733483.014764433] [controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-14] [0m[INFO] [1796733484.118031757] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733485.118031047] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733486.118650813] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733487.218031432] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733487.535258283] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733488.218031163] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733489.218028306] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733490.218040147] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733491.318036407] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733492.318403076] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733493.318032916] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733494.418049535] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733494.475802690] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733495.420966493] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733495.971471927] [controller_server]: Reached the goal![0m
+[component_container_isolated-14] [0m[INFO] [1796733496.003969005] [bt_navigator]: Goal succeeded[0m
+[component_container_isolated-14] [0m[INFO] [1796733507.780163715] [bt_navigator]: Begin navigating from current location (4.64, -1.95) to (3.75, -4.50)[0m
+[component_container_isolated-14] [0m[INFO] [1796733507.801098204] [controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-14] [0m[INFO] [1796733508.901871789] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733509.901850314] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733510.901851599] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733511.901844378] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733513.001853382] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733514.001847974] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733515.001849949] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733516.101850618] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733516.351413035] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733517.101855017] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733518.101851101] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733519.201849427] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733520.201848343] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733521.201907267] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733522.201840483] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733523.301848197] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733524.302110403] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733524.335713538] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [33m[WARN] [1796733524.761793111] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733525.301844644] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733526.401856487] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733527.401853791] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733528.401847003] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733529.401855866] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733530.408306902] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [33m[WARN] [1796733530.414879217] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733530.501848792] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733531.336124114] [controller_server]: Reached the goal![0m
+[component_container_isolated-14] [0m[INFO] [1796733531.370560332] [bt_navigator]: Goal succeeded[0m
+[component_container_isolated-14] [0m[INFO] [1796733542.395256902] [bt_navigator]: Begin navigating from current location (3.83, -4.33) to (4.75, -1.75)[0m
+[component_container_isolated-14] [0m[INFO] [1796733542.416392129] [controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-14] [0m[INFO] [1796733543.519108554] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733544.519106566] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733545.519114523] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733546.619111962] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733547.619117496] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733548.589813177] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733548.619123514] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733549.619116313] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733550.086708707] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [33m[WARN] [1796733550.685781525] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733550.719125607] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733551.719112485] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733552.719112071] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733553.821301689] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733554.819250323] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733555.245609207] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733555.552669333] [controller_server]: Reached the goal![0m
+[component_container_isolated-14] [0m[INFO] [1796733555.586667329] [bt_navigator]: Goal succeeded[0m
+[ekf_node-7] Failed to meet update rate! Took 0.039012131999999997978seconds. Try decreasing the rate, limiting sensor output frequency, or limiting the number of sensors.
+[component_container_isolated-14] [0m[INFO] [1796733566.617493667] [bt_navigator]: Begin navigating from current location (4.64, -1.95) to (3.75, -4.50)[0m
+[component_container_isolated-14] [0m[INFO] [1796733566.638860291] [controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-14] [0m[INFO] [1796733567.739513299] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733568.739561856] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733568.898254928] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733569.739504710] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733570.839503808] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733571.839520612] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733572.839508112] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733573.939525098] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733574.939507805] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733575.939507382] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733576.939502515] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733578.039503768] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733579.039510907] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733580.039502970] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733581.039737365] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733582.139511463] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733583.139504520] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733584.139498433] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733585.139477268] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733586.239498198] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733587.243891728] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733588.239507138] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733589.339502171] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733589.928226828] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733590.339531914] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733591.276574555] [controller_server]: Reached the goal![0m
+[component_container_isolated-14] [0m[INFO] [1796733591.300565613] [planner_server]: Goal was canceled. Canceling planning action.[0m
+[component_container_isolated-14] [33m[WARN] [1796733591.302520817] [planner_server]: [compute_path_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.[0m
+[component_container_isolated-14] [0m[INFO] [1796733591.309446458] [bt_navigator]: Goal succeeded[0m
+[component_container_isolated-14] [0m[INFO] [1796733602.380063140] [bt_navigator]: Begin navigating from current location (3.85, -4.38) to (4.75, -1.75)[0m
+[component_container_isolated-14] [0m[INFO] [1796733602.402126997] [controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-14] [0m[INFO] [1796733603.502980793] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733604.502956524] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733605.502902894] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733605.604261011] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733606.602890328] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733607.602894778] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733608.132758125] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733608.602889756] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733609.602910064] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733610.702904604] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733611.702893185] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733612.702898924] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733613.702907210] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733614.007935319] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733614.802907420] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733615.728368476] [controller_server]: Reached the goal![0m
+[component_container_isolated-14] [0m[INFO] [1796733615.760334518] [bt_navigator]: Goal succeeded[0m
+[ekf_node-7] Failed to meet update rate! Took 0.049795308000000003401seconds. Try decreasing the rate, limiting sensor output frequency, or limiting the number of sensors.
+[component_container_isolated-14] [0m[INFO] [1796733627.662106152] [bt_navigator]: Begin navigating from current location (4.62, -1.95) to (3.75, -4.50)[0m
+[component_container_isolated-14] [0m[INFO] [1796733627.684872180] [controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-14] [0m[INFO] [1796733627.685443580] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733628.785548304] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733629.785814121] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733629.965922976] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733630.787000075] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733631.684622162] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733631.885532723] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733632.264585976] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733632.888946511] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733633.885538363] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733634.986936775] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733635.987545468] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733636.985533295] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733638.085533811] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733639.085532151] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733640.085538772] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733641.085531521] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733642.085528085] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733643.185534190] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733643.364097676] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733644.185614894] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733645.187083026] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733646.286303818] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733647.285537493] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733648.285537236] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733648.804520087] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733649.285580130] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733650.385533722] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733651.385531278] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733652.385546728] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733653.386508031] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [31m[ERROR] [1796733654.085669786] [controller_server]: Failed to make progress[0m
+[component_container_isolated-14] [33m[WARN] [1796733654.087068523] [controller_server]: [follow_path] [ActionServer] Aborting handle.[0m
+[component_container_isolated-14] [0m[INFO] [1796733654.104337299] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap[0m
+[component_container_isolated-14] [0m[INFO] [1796733654.106216532] [controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-14] [33m[WARN] [1796733654.223330275] [controller_server]: Control loop missed its desired rate of 10.0000Hz[0m
+[component_container_isolated-14] [0m[INFO] [1796733654.407447000] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733655.506810788] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733656.506812829] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733657.506814663] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733657.629042024] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733658.606828017] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733659.606822976] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733660.236738502] [controller_server]: Reached the goal![0m
+[component_container_isolated-14] [0m[INFO] [1796733660.274048749] [bt_navigator]: Goal succeeded[0m
+[ekf_node-7] Failed to meet update rate! Took 0.07164732799999999624seconds. Try decreasing the rate, limiting sensor output frequency, or limiting the number of sensors.
+[ekf_node-7] Failed to meet update rate! Took 0.056620476000000002914seconds. Try decreasing the rate, limiting sensor output frequency, or limiting the number of sensors.
+[component_container_isolated-14] [0m[INFO] [1796733671.381047799] [bt_navigator]: Begin navigating from current location (3.72, -4.28) to (4.75, -1.75)[0m
+[component_container_isolated-14] [0m[INFO] [1796733671.402897536] [controller_server]: Received a goal, begin computing control effort.[0m
+[component_container_isolated-14] [0m[INFO] [1796733672.506134703] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733673.506143197] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733674.506264881] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733675.606138751] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733676.606149555] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733677.606320381] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733678.606139571] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733679.706131230] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733680.706144141] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [33m[WARN] [1796733680.722172420] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded![0m
+[component_container_isolated-14] [0m[INFO] [1796733681.706145175] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733682.806134551] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733683.806136815] [controller_server]: Passing new path to controller.[0m
+[component_container_isolated-14] [0m[INFO] [1796733684.523852482] [controller_server]: Reached the goal![0m
+[component_container_isolated-14] [0m[INFO] [1796733684.561324390] [bt_navigator]: Goal succeeded[0m

@@ -1,0 +1,6 @@
+[run_ppo_gazebo] start=(3.5,2.0) goal_map=(-3.5,-2.0) goal_odom=(-3.5,-2.0)
+[run_ppo_gazebo] topics ready=1 (waited 1s)
+[run_ppo_gazebo] status:
+{"result": "timeout", "steps": 374, "final_dist_to_goal": 6.2912, "final_x": 2.0589, "final_y": 0.9458}
+gazebo/run_ppo_gazebo.sh: line 28: 42983 Killed                  python3 "$PROJ/gazebo/ppo_nav_node.py" --ros-args -p policy_file:="$POLICY" -p goal_x:=$GX_ODOM -p goal_y:=$GY_ODOM -p obs_source:=$OBS_SOURCE -p log_csv:="$CSV" -p status_file:="$STATUS" > "$OUTDIR/${TAG}_node.log" 2>&1
+[run_ppo_gazebo] done. outdir=/home/ubuntu22/stand_up_v2/路线B_学习型对照/results_gazebo/ppo/top_r1

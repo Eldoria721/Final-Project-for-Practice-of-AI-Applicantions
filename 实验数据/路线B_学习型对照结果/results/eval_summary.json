@@ -1,0 +1,15 @@
+{
+  "model": "models/ppo_omnidirectional_final.zip",
+  "vec_normalize": "models/vec_normalize_final.pkl",
+  "n_episodes": 100,
+  "success_rate": 0.93,
+  "collision_rate": 0.05,
+  "timeout_rate": 0.02,
+  "mean_navigation_time_s": 7.224,
+  "mean_path_length_m": 8.192952,
+  "mean_min_obstacle_dist_m": 0.9000030000000002,
+  "mean_navigation_time_s_success_only": 6.775268817204301,
+  "mean_path_length_m_success_only": 7.796354838709677,
+  "std_navigation_time_s": 6.572094338945539,
+  "std_path_length_m": 6.501990420317151
+}

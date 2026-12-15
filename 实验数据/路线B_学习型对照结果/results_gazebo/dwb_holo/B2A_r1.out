@@ -1,0 +1,8 @@
+[run_dwb_gazebo] start=(-3.5,2.0) goal=(3.5,-2.0)
+[run_dwb_gazebo] nav2_params=/home/ubuntu22/stand_up_v2/路线B_学习型对照/gazebo/nav2_params_holo.yaml
+[run_dwb_gazebo] sim topics ready (waited 1s)
+[run_dwb_gazebo] 使用自定义 Nav2 参数：/home/ubuntu22/stand_up_v2/路线B_学习型对照/gazebo/nav2_params_holo.yaml
+[run_dwb_gazebo] nav2 active=1 (waited 2s)
+[run_dwb_gazebo] status:
+{"result": "succeeded", "steps": 234, "final_dist_to_goal": 0.1208, "final_x": 3.5311, "final_y": -1.8833}
+[run_dwb_gazebo] done. outdir=results_gazebo/dwb_holo/B2A_r1

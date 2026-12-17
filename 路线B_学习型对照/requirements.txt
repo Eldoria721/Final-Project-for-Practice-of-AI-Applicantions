@@ -1,0 +1,8 @@
+# 路线 B（学习型对照）依赖清单
+# 说明：torch 由 install.sh 单独以 CPU 版安装（避免默认拉取体积巨大的 CUDA 版 wheel），
+#       这里只列出其余锁定版本的依赖，保证可复现。
+numpy==1.26.4
+gymnasium==0.29.1
+stable-baselines3==2.3.2
+matplotlib==3.8.4
+tensorboard==2.17.0

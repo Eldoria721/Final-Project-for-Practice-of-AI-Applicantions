@@ -1,0 +1,9 @@
+# 虚拟环境与缓存
+.venv/
+__pycache__/
+*.pyc
+
+# 训练产物（体积较大，可按需提交）
+logs/
+models/*.zip
+results*/

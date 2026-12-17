@@ -74,6 +74,29 @@
 │   ├── maps/                    #   由场地 SDF 几何生成的静态地图（0.05 m/px）
 │   ├── tools/                   #   轨迹记录与出图脚本（6 个）
 │   └── README.md                #   本包详细说明：先导实验结论、复现步骤、踩坑记录
+├── 路线B_学习型对照/             # PPO 学习型方法：训练、评测、部署到 Gazebo（Python，单独的虚拟环境）
+│   ├── env/                     #   2D 训练环境：omnidirectional_nav.py（随机圆障碍）、rmua19_field.py（RMUA19 场地）
+│   ├── train_ppo.py             #   PPO 训练（--env random / field / field_real）
+│   ├── evaluate.py              #   100 个固定种子的评测，输出五项指标
+│   ├── verify_env.py、verify_field_env.py        #   两个环境的自检
+│   ├── make_plots.py、make_report_figures.py     #   出图
+│   ├── install.sh、requirements.txt              #   虚拟环境与依赖
+│   └── gazebo/                  #   部署到 Gazebo，与经典规划器同场对照（说明见其中的 README.md）
+│       ├── ppo_nav_node.py      #     策略推理节点
+│       ├── export_policy.py     #     把训练好的策略导出为 .npz（gazebo/ 下已附三个导出好的策略）
+│       ├── run_ppo_gazebo.sh、run_dwb_gazebo.sh  #     单次运行
+│       ├── run_all_scenarios.sh #     批跑：场景 × 方法 × 重复
+│       ├── nav2_params_holo.yaml、nav2_params_holo_matched.yaml、nav2_params_mppi.yaml   #     三种对照配置
+│       ├── analyze_gazebo.py、lateral_stats.py、metrics.py、diagnose_2d_scenarios.py      #     统计与诊断
+│       ├── make_holonomic_params.py、make_mppi_params.py                              #     由默认参数生成对照配置
+│       └── sim_field.launch.py、dwb_driver.py、shot.py、capture_screenshots.sh         #     仿真启动、发目标、截图
+├── 重复性实验/                   # 重复性实验的批跑与统计
+│   ├── run_repeat_ab.sh         #   固定 A→B 重复跑 N 次
+│   ├── summarize_repeat.py      #   汇总成功率、误差、时间并出图
+│   └── README.md                #   实验口径、复现命令、结果与注意事项
+├── repeat_exp/                  # 第二批（独立实现）的复现脚本
+│   ├── run_repeat.sh            #   每轮重启仿真再跑一次
+│   └── metrics_from_traj.py     #   由轨迹 CSV 计算单次指标
 ├── 真机工具/                     # 真机脚本，在小车的 Docker 容器内运行
 │   ├── teleop_safe.py           #   按住才走的键盘遥控，用 /scan_raw 做 0.35 m 防撞
 │   ├── teleop_watchdog.py       #   遥控失联时自动刹车
@@ -93,14 +116,13 @@
     └── nav_20261208/            #   自主导航逐次指标、12 条轨迹、轨迹叠图与出图脚本
 ```
 
-### 3.1 尚未纳入本仓库的代码
+### 3.1 代码的来源与入库时的改动
 
-下面的脚本在结题阶段保存在实验服务器上，还没有迁入本仓库。因此，用本仓库目前可以复现**仿真里的单次 A→B 导航**和**真机的建图、导航流程**，但不能一键重跑 40 次重复实验、PPO 训练评测和五方法对照。这些实验的**结果数据和模型已经包含**在 `实验数据/` 下。
+`路线B_学习型对照/`、`重复性实验/`、`repeat_exp/` 三个目录来自做实验的那台 Ubuntu 22.04 机器，当时分别位于 `stand_up_v2/路线B_学习型对照/`、`stand_up_v2/中期答辩/重复性实验/` 和 `~/repeat_exp/`。
 
-- 重复性实验的批跑与统计脚本：`run_repeat_ab.sh`、`run_repeat.sh`、`summarize_repeat.py`、`metrics_from_traj.py`
-- PPO 部分：2D 训练环境、训练脚本、100 种子评测脚本、部署到 Gazebo 的节点
-- 五方法对照的批跑与分析脚本：`analyze_gazebo.py`、`lateral_stats.py`，以及 DWB-全向、合速度匹配、MPPI 三种配置的 Nav2 参数文件
-- 图 5–图 14 的出图脚本（各结果目录下已带有成图）
+- **模型、训练日志和评测结果不在代码目录里**，统一放在 `实验数据/路线B_学习型对照结果/`。原机器上代码目录里的 `models/`、`logs/`、`results*/` 是指向数据目录的符号链接；要在新环境里按默认路径运行，可以照此建链接，或者用 `--model`、`--root` 等参数直接指向数据目录。
+- **入库时只改了 6 个脚本里的 10 行写死的个人路径**，换成按脚本位置推算的相对路径或环境变量（`ROS_WS`，默认 `~/rm_nav_ws`）。其余代码与做实验时一致。
+- 这些脚本只在原实验机上运行过，没有在全新机器上重跑验证过。
 
 ## 4. 环境与依赖
 
@@ -112,15 +134,20 @@
 - `colcon`、`rosdep`、`vcstool`
 - Python 3：`numpy`、`matplotlib`、`pyyaml`、`pillow`（`rm_nav_ws/src/rmua19_nav/tools/` 下的出图脚本使用）
 
+**学习型方法（Python，不依赖 ROS）**
+
+- `路线B_学习型对照/requirements.txt` 锁定了版本：`numpy 1.26.4`、`gymnasium 0.29.1`、`stable-baselines3 2.3.2`、`matplotlib 3.8.4`、`tensorboard 2.17.0`
+- PyTorch（CPU 版即可），由 `路线B_学习型对照/install.sh` 在创建虚拟环境时安装
+
 **真机**
 
 - 幻尔 JetAuto：麦克纳姆轮底盘、RPLIDAR A1、NVIDIA Jetson Nano（4 GB）
 - 主机 Ubuntu 18.04；ROS 2 Humble 运行在厂商提供的 Docker 容器 `jetauto` 中
-- 厂商 SDK **不随本仓库提供**，需要按厂商文档装好；本仓库只包含自写脚本和对厂商文件的修改说明（见第 6 节）
+- 厂商 SDK **不随本仓库提供**，需要按厂商文档装好；本仓库只包含自写脚本和对厂商文件的修改说明（见第 7 节）
 
 ## 5. 仿真：安装与运行
 
-> 下面的步骤按原实验环境整理。原环境在实验服务器上，没有在全新机器上从头重跑验证过；如果某一步与你的环境不符，以 [rmua19_nav/README.md](rm_nav_ws/src/rmua19_nav/README.md) 的踩坑记录为线索排查。
+> 下面的步骤按原实验环境（一台 Ubuntu 22.04 机器）整理，没有在全新机器上从头重跑验证过；如果某一步与你的环境不符，以 [rmua19_nav/README.md](rm_nav_ws/src/rmua19_nav/README.md) 的踩坑记录为线索排查。
 
 **安装**
 
@@ -172,7 +199,83 @@ python3 ~/rm_nav_ws/src/rmua19_nav/tools/plot_trajectory.py --csv /tmp/traj.csv 
     --out /tmp/traj.png --start -3.5 -2.0 --goal 3.5 2.0
 ```
 
-## 6. 真机：部署与运行
+## 6. 学习型方法：训练、评测与同场对照
+
+这一部分是 Python 代码，和 Nav2 工作空间分开，使用自己的虚拟环境。各脚本更细的说明见 [路线B_学习型对照/README.md](路线B_学习型对照/README.md) 和 [路线B_学习型对照/gazebo/README.md](路线B_学习型对照/gazebo/README.md)。下面的命令按原实验的流程整理，没有在全新机器上重跑过。
+
+**安装**
+
+```bash
+cd 路线B_学习型对照
+bash install.sh                 # 创建 .venv 并安装依赖
+source .venv/bin/activate
+```
+
+**训练与评测（2D 环境，不需要 ROS）**
+
+```bash
+D=../实验数据/路线B_学习型对照结果     # 已有的模型、训练日志和评测结果都在这里
+
+python verify_env.py               # 随机障碍环境自检
+python verify_field_env.py         # RMUA19 场地环境自检
+
+python train_ppo.py --env random --timesteps 500000 --n-envs 8     # 先小规模跑通
+python train_ppo.py --env field  --timesteps 2000000 --n-envs 8    # 正式训练（带早停）
+
+python evaluate.py --env field --model $D/models/field/ppo_field_final.zip \
+    --vec-normalize $D/models/field/vec_normalize_field_final.pkl --outdir results_field
+python make_plots.py --traj results_field/eval_trajectories.npz --outdir results_field/figures
+```
+
+`--env` 有三种：`random`（10 m × 10 m，随机圆障碍）、`field`（RMUA19 场地的几何复现）、`field_real`（场地环境，按真实激光口径）。训练产物默认写到当前目录的 `models/` 和 `logs/`，评测结果写到 `--outdir`。
+
+**部署到 Gazebo，与经典规划器同场对照**
+
+```bash
+# 先加载 ROS 2 和第 5 节编好的工作空间，再进入代码目录
+source /opt/ros/humble/setup.bash && source ~/rm_nav_ws/install/setup.bash
+cd 路线B_学习型对照 && source .venv/bin/activate
+D=../实验数据/路线B_学习型对照结果
+
+# 1) 导出策略：把训练好的模型转成 .npz，推理节点只依赖 numpy（gazebo/ 下已附三个导出好的策略）
+python gazebo/export_policy.py --model $D/models/field_real/ppo_field_real_final.zip \
+    --vec-normalize $D/models/field_real/vec_normalize_field_real_final.pkl \
+    --env field_real --out gazebo/policy_field_real.npz --selftest
+
+# 2) 单次运行 A→B：PPO 和 Nav2/DWB 各一次
+bash gazebo/run_ppo_gazebo.sh -3.5 -2.0 3.5 2.0 gazebo/policy_field.npz /tmp/ppo A2B
+bash gazebo/run_dwb_gazebo.sh -3.5 -2.0 3.5 2.0 /tmp/dwb A2B
+
+# 3) 批跑：5 个场景，每个场景重复 3 次，每种方法 15 次
+OUT=/tmp/results_gazebo
+bash gazebo/run_all_scenarios.sh 3 gazebo/policy_field.npz $OUT dwb,ppo,mppi      # DWB（差速）、PPO、MPPI
+DWB_DIR_NAME=dwb_holo NAV2_PARAMS=$PWD/gazebo/nav2_params_holo.yaml \
+    bash gazebo/run_all_scenarios.sh 3 dummy $OUT dwb                             # DWB-全向
+DWB_DIR_NAME=dwb_holo_matched NAV2_PARAMS=$PWD/gazebo/nav2_params_holo_matched.yaml \
+    bash gazebo/run_all_scenarios.sh 3 dummy $OUT dwb                             # DWB-全向 + 合速度匹配
+
+# 4) 汇总：每次运行写进 per_run.csv，分方法、分场景的汇总写进 summary.json，并出两张图
+python gazebo/analyze_gazebo.py --root $OUT --methods dwb,ppo,dwb_holo,dwb_holo_matched,mppi
+```
+
+- 三种对照配置由 `gazebo/make_holonomic_params.py` 和 `gazebo/make_mppi_params.py` 从 `rmua19_nav` 的默认参数生成，仓库里已附生成结果。
+- `gazebo/lateral_stats.py` 统计横向运动占比；`gazebo/diagnose_2d_scenarios.py` 在 2D 环境里重放同一场景，用来判断 PPO 的失败是策略问题还是 Gazebo 特有的。
+- 75 次运行以小时计，建议用 `nohup` 或 `tmux` 放在后台跑。脚本默认从 `~/rm_nav_ws` 加载工作空间，位置不同时用环境变量 `ROS_WS` 指定。
+
+**重复性实验的批跑**
+
+```bash
+# 第一批与追加批次：固定 A→B 重复跑 N 次（默认 15），每次约 1 分钟。
+# 第二个参数是输出目录，务必给一个新的：默认写进 实验数据/重复性实验/，会覆盖已有批次
+cd 重复性实验
+nohup bash run_repeat_ab.sh 15 /tmp/repeat_new > /tmp/repeat_batch.log 2>&1 &
+../路线B_学习型对照/.venv/bin/python summarize_repeat.py --root /tmp/repeat_new    # 汇总并出图
+
+# 第二批（独立实现）：每轮重启仿真再跑，产物写到当前目录的 repeat_results/
+cd ../repeat_exp && FASTDDS_BUILTIN_TRANSPORTS=UDPv4 bash run_repeat.sh 15
+```
+
+## 7. 真机：部署与运行
 
 **对厂商文件的两处修改**（厂商 SDK 不在本仓库中，这里只说明改了什么）
 
@@ -227,7 +330,7 @@ python3 /home/ubuntu/maps/nav_run_logger.py --layout open_A2B --run 1 \
 - 上面的目标坐标对应本仓库所附的实验室地图，换地图后需要重新选点。
 - `nav_run_logger.py` 每次运行向 CSV 追加一行，并把这次 AMCL 轨迹存成单独的文件。成功判定是动作返回 `SUCCEEDED` 且终点误差小于 0.30 m。
 
-## 7. 数据与出图
+## 8. 数据与出图
 
 | 位置 | 内容 |
 |---|---|
@@ -253,7 +356,7 @@ python 真机数据_20261208/nav_20261208/plot_nav_traj.py
 `nav_run_logger.py` 输出的 CSV 每行字段如下：
 `layout, run, time, goal_x, goal_y, result, final_x, final_y, yaw_deg, distance_error_m, time_s, path_m, min_scan_m, success`。
 
-## 8. 已知局限
+## 9. 已知局限
 
 1. **PPO 的部署问题没有修复。** PPO 在 Gazebo 中成功率 73.3%，失败的根因已经定位（训练环境里碰到障碍即终止回合，策略没有学过贴障后如何脱困），但修复方案没有实施。
 2. **样本量有限。** 五方法对照每种配置只有 15 次，真机导航只有 5 次，只支持趋势性结论。
@@ -261,13 +364,12 @@ python 真机数据_20261208/nav_20261208/plot_nav_traj.py
 4. **动态障碍没有在 Gazebo 中验证。** 同场对照里的障碍全是静态木箱，动态障碍只在 2D 训练环境里覆盖。
 5. **真机实验只覆盖开阔的静态区域。** 没有在真机上测试密集绕障和动态障碍。
 6. **真机与仿真的配置不同。** 真机使用厂商的 Nav2 参数，速度上限只有仿真的四分之一；车尾方向没有激光观测；轮式里程计有漂移。
-7. **部分脚本尚未入库**，见 3.1 节。
 
-## 9. 第三方组件
+## 10. 第三方组件
 
 | 组件 | 说明 |
 |---|---|
 | [rmoss_core](https://github.com/robomaster-oss/rmoss_core)、[rmoss_interfaces](https://github.com/robomaster-oss/rmoss_interfaces)、[rmoss_gazebo](https://github.com/robomaster-oss/rmoss_gazebo)、[rmoss_gz_resources](https://github.com/robomaster-oss/rmoss_gz_resources)、[rmua19_gazebo_simulator](https://github.com/robomaster-oss/rmua19_gazebo_simulator) | RoboMaster-OSS 的仿真支持包，Apache-2.0。本仓库不包含其源码，通过 `sim.repos` 引用固定版本，修改以 `patches/` 给出 |
 | [Nav2](https://github.com/ros-planning/navigation2)、[SLAM Toolbox](https://github.com/SteveMacenski/slam_toolbox)、ros_gz / Ignition Gazebo | Apache-2.0 |
-| [Stable-Baselines3](https://github.com/DLR-RM/stable-baselines3) | PPO 训练框架，MIT |
+| [Stable-Baselines3](https://github.com/DLR-RM/stable-baselines3)、[Gymnasium](https://github.com/Farama-Foundation/Gymnasium)、PyTorch | PPO 训练框架、环境接口与深度学习框架，MIT / BSD-3 |
 | 幻尔 JetAuto 厂商 SDK | 商业授权，不随本仓库分发 |
